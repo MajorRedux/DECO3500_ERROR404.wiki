@@ -24,3 +24,7 @@ For cons, such as CSGO or PUBG, there's no in-game chat box since these are comp
 5. Made the initial prototype with non-functional.
 
 For the next stage before WEEK9， I will continue to follow my weekly project plan. Besides, I will keep doing an interview about my initial prototype and collect their feedback. 
+
+# WEEK8 STANDUP
+Feedback:
+specific the target audience group and how can use social technology to solve this problem.
