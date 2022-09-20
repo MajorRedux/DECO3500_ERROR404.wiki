@@ -29,7 +29,11 @@ Plan to do next week:
 1. finish the mid-fi prototype and do some user tests. 
 2. Observe users' reactions and usage habits during the process, collect feedback, and summarise.
 
-# WEEK9：
-Change the audience to student
+## WEEK8 Feedback：
+Need to narrow the scope of the target users, try to start from the daily habits of the target users, through their daily behavior according to the designed software so that they can change their current sedentary game habits, combined with their daily scenarios to design.
 
-Students can collect props on the bus or subway on their way to school if they are taking public transportation to school. Students can upgrade on campus by converting experience or gold according to the amount of exercise they have done that day. At the same time, students can play against each other after class in the classroom or on the playground. 
+# WEEK9：
+
+According to the feedback given last week, I set the target users as students.
+
+Update function： Students can collect props on the bus or subway on their way to school if they are taking public transportation to school. Students can upgrade on campus by converting experience or gold according to the amount of exercise they have done that day. At the same time, students can play against each other after class in the classroom or on the playground. 
