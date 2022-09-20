@@ -31,4 +31,5 @@ Plan to do next week:
 
 # WEEK9：
 Change the audience to student
+
 Students can collect props on the bus or subway on their way to school if they are taking public transportation to school. Students can upgrade on campus by converting experience or gold according to the amount of exercise they have done that day. At the same time, students can play against each other after class in the classroom or on the playground. 
