@@ -1,3 +1,4 @@
+# WEEK8：
 adv： Unique gameplay: Use different interaction modes to capture Pokémon
 
 dis：
@@ -27,3 +28,5 @@ Users can find virtual pets by looking in certain areas of the park and can capt
 Plan to do next week: 
 1. finish the mid-fi prototype and do some user tests. 
 2. Observe users' reactions and usage habits during the process, collect users' feedback and summarise.
+
+WEEK9：
