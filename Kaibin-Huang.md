@@ -29,4 +29,4 @@ Plan to do next week:
 1. finish the mid-fi prototype and do some user tests. 
 2. Observe users' reactions and usage habits during the process, collect users' feedback and summarise.
 
-WEEK9：
+# WEEK9：
