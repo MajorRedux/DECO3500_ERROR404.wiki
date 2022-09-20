@@ -2,7 +2,7 @@
 adv： Unique gameplay: Use different interaction modes to capture Pokémon
 
 dis：
-The introductory interface is very simple. You won't find any progressive hints telling the user these key actions.
+The introductory interface is straightforward. You won't find any progressive hints telling the user these key actions.
 
 Give Pokémon to the professor to evolve Pokémon
 How specific items are used in the game, such as Razz Berries
@@ -23,10 +23,12 @@ the interviewee said they want to have more interaction with virtual pets or ava
 Project
 device: AR glass and Smartphone with AR function
 The main game scenes will be designed in parks and indoor fitness areas.
-Users can find virtual pets by looking in certain areas of the park and can capture them through props. Energy can be gained through human movement so that pets gain skills and level up. Different users can play against each other, or exchange equipment between them. You can also team up with multiple people at the same time to play against each other, and you can gain experience and equipment by playing against each other.
+Users can find virtual pets by looking in some regions of the park and can capture them through props. Energy can be gained through human movement so that pets gain skills and level up. Different users can play against each other, or exchange equipment between them. You can also team up with multiple people at the same time to play against each other, and you can gain experience and equipment by playing against each other.
 
 Plan to do next week: 
 1. finish the mid-fi prototype and do some user tests. 
-2. Observe users' reactions and usage habits during the process, collect users' feedback and summarise.
+2. Observe users' reactions and usage habits during the process, collect feedback, and summarise.
 
 # WEEK9：
+Change the audience to student
+Students can collect props on the bus or subway on their way to school if they are taking public transportation to school. Students can upgrade on campus by converting experience or gold according to the amount of exercise they have done that day. At the same time, students can play against each other after class in the classroom or on the playground. 
