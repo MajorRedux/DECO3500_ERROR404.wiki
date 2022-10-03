@@ -11,9 +11,30 @@ Roguelikes are a subgenre of video games defined by permanent death, procedurall
 Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
 ## Methodology
 The user-centred design will be approached in various steps, contributing to a playable prototype that simulates the design outcomes outlined by the opportunity space:
-1. **Design and Requirement Plan:** 
-   1. Write a brief
+1. **Research and Analysis:** 
+   1. Historical taxonomy study into RRMs in Roguelikes
+   2. Ethnographic study into the roguelike community
+   3. Case studies of specific roguelikes which will inform the design of new RRM systems addressing social and mobile computing
+2. **Design and Requirement Plan:** 
+   1. Write a brief requirement plan to understand key deliverables
+   2. Write a design plan that incorporates findings from research and analysis and outlines project system designs
 # **Process**
+## Research
+List of studies undertaken to inform the design.
+### Historical Taxonomic Study
+#### Rogue (1980)
+Considered to be the first roguelike and the eponym of the roguelike subgenre (Rogue Basin, 2008), Rogue pioneered many of the random reward mechanisms (RRM) found in the roguelike genre including permanent death, transient runs, procedural levels and random rewards (Toy & Wichman, 1980). The random reward mechanisms in Rogue made particular use of limiting the choice of the player, whether it be in an encounter, moving to another room/floor or when choosing a reward, to reduce the information load on the player (Miller, 1994) and to keep them engaged (Schwartz, 2005). The Berlin Interpretation created a strict guideline for what constituted a 'roguelike', but most of these factors were primarily due to technological limitations such as limited storage space forcing the use of ASCII characters or turn-based movement because of weak CPU power (Rogue Basin, 2008). Later interpretations culled these requirements, broadening the definition of roguelikes and opening it to a wider subgenre (Grey, 2013). 
+
+> Grey, D. (2013). Screw the Berlin Interpretation!. Gamesofgrey.com. http://www.gamesofgrey.com/blog/?p=403
+
+> Miller, G. (1994). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 101(2), 343–352. https://doi.org/10.1037//0033-295X.101.2.343
+
+> Rogue Basin. (2008). Berlin Interpretation. Roguebasin.com. http://www.roguebasin.com/index.php?title=Berlin_Interpretation
+
+> Schwartz. (2005). The paradox of choice : why more is less (1st paperback edition.). Harper Perennial.
+
+> Toy, M., & Wichman, G. (1980). Rogue [Computer Game]. Epyx. https://store.steampowered.com/app/1443430/Rogue/
+
 
 ## Requirement Plan
 Brief outline and plan that defines the core requirements of the project.
