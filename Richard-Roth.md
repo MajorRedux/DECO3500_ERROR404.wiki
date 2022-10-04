@@ -223,6 +223,31 @@ Brief outline and plan that defines the core requirements of the project.
 
 ## Design Plan [Week 7]
 Brief outline of possible designs for social and mobile computing project based on research, analysis and synthesis.
+### Purpose
+Project will develop two systems which will each target an aspect of social and mobile computing. Each system will contain aspects from RRMs. Below are some brainstorming ideas for the various areas.
+ 
+Social will target any of these areas:
+* Awareness
+* Collaboration
+* Coordination
+* Articulation work
+* Conversation
+* Interaction
+* Mutual Learning
+* Presence
+* Activity Traces
+* Synchronous/Asynchronous Interaction
+
+Mobile will target any of these areas:
+* Context-specific
+* Context-diverse
+* Context-independent
+* Context-aware
+* Location-specific
+* Location-aware
+* Transience
+* Public/Private
+
 
 ## Design and Early Prototyping [Week 8]
 
