@@ -34,6 +34,8 @@ Need to narrow the scope of the target users, try to start from the daily habits
 
 # WEEK9：
 
-According to the feedback given last week, I set the target users as students.
+I set the target users as university students based on the feedback given last week.
 
-Update function： Students can collect props on the bus or subway on their way to school if they are taking public transportation to school. Students can upgrade on campus by converting experience or gold according to the amount of exercise they have done that day. At the same time, students can play against each other after class in the classroom or on the playground. 
+Update function： Students can collect props on the bus or subway on their way to school if they are taking public transportation to school. Students can upgrade on campus by converting experience or gold according to the amount of exercise they have done that day. At the same time, students can play against each other after class in the gym or on the playground. 
+
+Create a Hi-Fi prototype based on the idea. 
