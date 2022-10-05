@@ -6,7 +6,7 @@
 
 # **Summary**
 ## Problem
-Roguelikes are a subgenre of video games defined by permanent death, procedurally generated levels and random reward mechanisms all of which contribute to a highly replayable experience. The problem with roguelikes is that they are a single player experience and non-modal, generally lacking social interaction features and location interactivity.
+Roguelikes are a subgenre of video games defined by permanent death, procedurally generated levels and random reward mechanisms all of which contribute to a highly replayable experience. The problem with roguelikes is that they are a single player, lacking social interaction features and experience, and they have low platform mobility, generally due to complicated control schema and complex user interaction requirements.
 ## Opportunity Space
 Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
 ## Methodology
@@ -222,10 +222,25 @@ Brief outline and plan that defines the core requirements of the project.
 * Max 1000 words. References excluded. APA 7 reference style.
 
 ## Design Plan [Week 7]
-Brief outline of possible designs for social and mobile computing project based on research, analysis and synthesis.
-### Purpose
-Project will develop two systems which will each target an aspect of social and mobile computing. Each system will contain aspects from RRMs. Below are some brainstorming ideas for the various areas.
- 
+Brief outline of the design plan which will detail the process for the project based on social and mobile computing research, analysis and synthesis.
+### Process
+
+<img align="right" src="https://user-images.githubusercontent.com/28383340/194042186-2361ab21-4ef0-43f2-be45-5e677a62c23d.jpg">
+
+The project will use the user-centred design (UCD) process outlined in various phases, each focusing on gaining a deeper understanding of who will be using the project. The process will draw from ISO 9241-210:2019 (2019) to define the design life cycle and requirements.
+
+Each phase of the project will focus on an explicit understanding of the user, tasks and environment to drive and refine user-centred evaluation, and to address the user experience. The process will be iterative, utilising a three staged prototype approach (low, mid, high).
+
+The design phases for this project will be as follows:
+* Context of use: This was covered by assessment 1 and 2. Users are video game players that play roguelikes and are seeking a more engaging experience, increasing replayability and game longevity. 
+* Requirements: These are the metrics by which the success of the prototype is measured against. In this case, it is the level of social interaction (without actual multiplayer) and the mobility of the game across various platforms.
+* Design solutions: Starting with a rough concept, these design solutions will be evaluated based on feedback from users from a low fidelity prototype (sketches), through to a medium fidelity paper prototype, and finally ending with a high fidelity digital simulation.
+* Evaluation: At each stage; low, mid, and high, feedback will be gathered from users and integrated into design considerations and analysis.
+
+> International Standards Organisation. (2019). Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems. ISO 9241-210:2019. https://www.iso.org/standard/77520.html
+
+## Initial Design Solution and Low Fidelity Prototyping [Week 8]
+
 Social will target any of these areas:
 * Awareness
 * Collaboration
@@ -248,10 +263,7 @@ Mobile will target any of these areas:
 * Transience
 * Public/Private
 
-
-## Design and Early Prototyping [Week 8]
-
-## Critique and Initial Evaluation [Week 8]
+## Initial Design Solution User Evaluation [Week 8]
 
 ## Prototype Iteration and Evaluation [Week 9]
 
