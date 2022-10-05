@@ -189,6 +189,16 @@ User Comment Analysis:
 
 > Thatgamecompany & Annapurna Interactive. (2012). Journey [Video Game]. Thatgamecompany/Annapurna Interactive. https://store.steampowered.com/app/638230/Journey/
 
+### Case Studies
+
+#### Darkest Dungeon
+#### Dragon's Dogma
+#### FTL: Faster than Light
+#### Hades
+#### Slay the Spire
+
+### Contextual Inquiry
+
 ## Requirement Plan [Week 7]
 Brief outline and plan that defines the core requirements of the project.
 ### Criteria
@@ -241,20 +251,25 @@ The design phases for this project will be as follows:
 
 ## Initial Design Solution and Low Fidelity Prototyping [Week 8]
 
-Social will target any of these areas:
-* Awareness
-* Collaboration
-* Coordination
-* Articulation work
-* Conversation
-* Interaction
-* Mutual Learning
-* Presence
-* Activity Traces
-* Synchronous/Asynchronous Interaction
+The reality of this project is that its primary success metrics are defined by the marking rubric for the project assignment. This is broadly outlined by the Requirements section. The requirements target three key aspects that the project should target; innovation, insight and realism. In terms of this project, these aspects are understood as:
+* Innovation: Novel and original idea which may be inspired by existing systems, but modified in a significant way
+* Insight: Research and user centred analysis into the technologies, systems and concepts regarding the innovation
+* Realism: Any solution needs to be implementable in a reasonable amount of time using existing resources
 
-Mobile will target any of these areas:
-* Context-specific
+Social should target any or more of these areas:
+* Awareness: The knowledge or perception of others in the setting or environment.
+* Collaboration: Working together with others towards a common goal.
+* Coordination: Working together in cohesion, completing more complex tasks.
+* Articulation work: The work around a task that cooperation makes possible. Secondary work processes.
+* Conversation: Engaging in dialogue or sharing of ideas/concepts.
+* Interaction: Social interacting with one another in any sense.
+* Mutual Learning: Learning cooperatively or together, learning from each other.
+* Presence: Feeling of being inside a mediated world.
+* Activity Traces: Detailed behaviour about another user, process or system.
+* Synchronous/Asynchronous Interaction: Interacting together or interacting through a time lag.
+
+Mobile should target any or more these areas:
+* Context-specific: 
 * Context-diverse
 * Context-independent
 * Context-aware
@@ -264,6 +279,9 @@ Mobile will target any of these areas:
 * Public/Private
 
 ## Initial Design Solution User Evaluation [Week 8]
+
+![initial_design_solution_iteration1](https://user-images.githubusercontent.com/28383340/194182114-ab9ebaae-dbde-41e8-8569-f0eb28316091.jpg)
+
 
 ## Prototype Iteration and Evaluation [Week 9]
 
