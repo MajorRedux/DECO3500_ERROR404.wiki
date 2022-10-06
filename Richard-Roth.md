@@ -251,6 +251,8 @@ The design phases for this project will be as follows:
 
 ## Initial Design Solution and Low Fidelity Prototyping [Week 8]
 
+<img align="right" src="https://user-images.githubusercontent.com/28383340/194188819-0847da94-2f9c-4d14-b298-070d28028ccd.jpg">
+
 The reality of this project is that its primary success metrics are defined by the marking rubric for the project assignment. This is broadly outlined by the Requirements section. The requirements target three key aspects that the project should target; innovation, insight and realism. In terms of this project, these aspects are understood as:
 * Innovation: Novel and original idea which may be inspired by existing systems, but modified in a significant way
 * Insight: Research and user centred analysis into the technologies, systems and concepts regarding the innovation
@@ -269,18 +271,32 @@ Social should target any or more of these areas:
 * Synchronous/Asynchronous Interaction: Interacting together or interacting through a time lag.
 
 Mobile should target any or more these areas:
-* Context-specific: 
-* Context-diverse
-* Context-independent
-* Context-aware
-* Location-specific
-* Location-aware
-* Transience
-* Public/Private
+* Context-specific: Does the user gain satisfaction from the specific context of use of the app
+* Context-diverse: 
+* Context-independent:
+* Context-aware: 
+* Location-specific: Is the app functionality specific to the user location
+* Location-aware: Does the app know about the environment of the user
+* Transience: Is the app experience repeatable and unchanging, or unique and can only be experienced once
+* Public/Private: Is the app for private use or public use
+
+Any solution will be integrated into BrightStar: Last Stand (BS:LS), so there is an added restriction of the solution being implementable and adding to the user experience of BS:LS. A potential solution must also integrate random reward mechanisms in some fashion.
+
+![initial_design_solution_iteration1](https://user-images.githubusercontent.com/28383340/194182114-ab9ebaae-dbde-41e8-8569-f0eb28316091.jpg)
+
+The initial design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Darkest Dungeon. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
+* Awareness: The helped player is aware that other players are playing and thus, is aware they were helped by another player who sacrificed their run to help someone else. This encourages the player into 'pay it forward' behaviour when they get deeper into the game.
+* Collaboration: More experienced and advanced players will sacrifice their runs to help newer players, thus creating a cycle of collaboration and mutual assistance towards a common goal (fully completing the game).
+* Articulation work: Players, over successive runs, become aware of how to maximise runs and achieve high scores and achievements. At some point, they will require assistance from other players, thus the 'run sacrifice' becomes part of the articulation toward the final goal.
+* Interaction: Although players do not interact in synchronous, there is an asynchronous interaction between players when they help each other by proxy, through the NPCs.
+* Mutual Learning & Activity Trace: As roguelikes rely heavily on builds and random rewards, there is a strategy to maximising the effectiveness of the player avatar (ship), thus this 'helping' functions as an activity trace, showing what choices other players made and contributing to mutual learning between players asynchronously, observing other builds as they come to help players in need.
+* Presence: Players feel like the world has consistent rules and that their experience is mediated by the game system, additionally they can feel the meta presence of all the other players striving toward the same goals.
+
+
 
 ## Initial Design Solution User Evaluation [Week 8]
 
-![initial_design_solution_iteration1](https://user-images.githubusercontent.com/28383340/194182114-ab9ebaae-dbde-41e8-8569-f0eb28316091.jpg)
+
 
 
 ## Prototype Iteration and Evaluation [Week 9]
