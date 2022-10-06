@@ -39,3 +39,10 @@ I set the target users as university students based on the feedback given last w
 Update function： Students can collect props on the bus or subway on their way to school if they are taking public transportation to school. Students can upgrade on campus by converting experience or gold according to the amount of exercise they have done that day. At the same time, students can play against each other after class in the gym or on the playground. 
 
 Create a Hi-Fi prototype based on the idea. 
+My project is mainly a socially interactive game designed using AR technology. The main target group is school students and the scenario is mainly within the school area. The goal is to get current students to change their current sedentary gaming habits and get exercise in the game, while still being able to socialize face-to-face.
+This is the high-fidelity prototype I created, and when the user first enters the app they need to fill in their basic information.
+The user enters the scanning page, and on their way to the classroom, they will randomly drop some props and some small monsters, which the user can see and pick up the equipment or capture these monsters through the software.
+At the same time, the application can be recorded, or connected with other smart wearable devices to obtain the user's daily exercise information. The amount of exercise can be converted into points for upgrading equipment or upgrading levels.
+In the game, users can select a safe place to duel, and choose nearby friends to fight. Or you can choose a place to trade items.
+
+The prop warehouse and the prop exchange page need to be designed and tested by several rounds of users to determine the final version.
