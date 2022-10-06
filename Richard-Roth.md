@@ -284,13 +284,22 @@ Any solution will be integrated into BrightStar: Last Stand (BS:LS), so there is
 
 ![initial_design_solution_iteration1](https://user-images.githubusercontent.com/28383340/194182114-ab9ebaae-dbde-41e8-8569-f0eb28316091.jpg)
 
-The initial design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Darkest Dungeon. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
+The initial design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Darkest Dungeon, and platform mobility , inspired by Slay the Spire and FTL. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
 * Awareness: The helped player is aware that other players are playing and thus, is aware they were helped by another player who sacrificed their run to help someone else. This encourages the player into 'pay it forward' behaviour when they get deeper into the game.
 * Collaboration: More experienced and advanced players will sacrifice their runs to help newer players, thus creating a cycle of collaboration and mutual assistance towards a common goal (fully completing the game).
 * Articulation work: Players, over successive runs, become aware of how to maximise runs and achieve high scores and achievements. At some point, they will require assistance from other players, thus the 'run sacrifice' becomes part of the articulation toward the final goal.
 * Interaction: Although players do not interact in synchronous, there is an asynchronous interaction between players when they help each other by proxy, through the NPCs.
 * Mutual Learning & Activity Trace: As roguelikes rely heavily on builds and random rewards, there is a strategy to maximising the effectiveness of the player avatar (ship), thus this 'helping' functions as an activity trace, showing what choices other players made and contributing to mutual learning between players asynchronously, observing other builds as they come to help players in need.
 * Presence: Players feel like the world has consistent rules and that their experience is mediated by the game system, additionally they can feel the meta presence of all the other players striving toward the same goals.
+In terms of the mobile aspects of the project. Video games are delivered on a variety of devices which are used in different contexts, whether the player is on the bus travelling to work, at home playing on their PC or sitting on the couch playing on a console with their television. Portability of the game allowing its use in different locations is not just a matter of technology, but also of design and user interaction. A game with a complex control schema is difficult to use on a mobile device, but at the same time a game with non-reactive UI does not look aesthetically pleasing on a PC screen or television, so a balance needs to be struck in terms of visual and UI design or the game interaction needs to be reactive. BS:LS will focus on a balance between the two strategies, developing reactive design in the UI and in-game camera to suit various contexts of interaction, while also limiting the design such that it does not stray too far into a mobile or PC design modality. The systems within the app will address:
+* Context-Specific:
+* Context-Diverse:
+* Context-Independent:
+* Context-Aware:
+* Location-Specific:
+* Location-
+
+
 
 
 
