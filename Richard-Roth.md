@@ -292,12 +292,14 @@ The initial design solution will consider asynchronous player interaction, inspi
 * Mutual Learning & Activity Trace: As roguelikes rely heavily on builds and random rewards, there is a strategy to maximising the effectiveness of the player avatar (ship), thus this 'helping' functions as an activity trace, showing what choices other players made and contributing to mutual learning between players asynchronously, observing other builds as they come to help players in need.
 * Presence: Players feel like the world has consistent rules and that their experience is mediated by the game system, additionally they can feel the meta presence of all the other players striving toward the same goals.
 In terms of the mobile aspects of the project. Video games are delivered on a variety of devices which are used in different contexts, whether the player is on the bus travelling to work, at home playing on their PC or sitting on the couch playing on a console with their television. Portability of the game allowing its use in different locations is not just a matter of technology, but also of design and user interaction. A game with a complex control schema is difficult to use on a mobile device, but at the same time a game with non-reactive UI does not look aesthetically pleasing on a PC screen or television, so a balance needs to be struck in terms of visual and UI design or the game interaction needs to be reactive. BS:LS will focus on a balance between the two strategies, developing reactive design in the UI and in-game camera to suit various contexts of interaction, while also limiting the design such that it does not stray too far into a mobile or PC design modality. The systems within the app will address:
-* Context-Specific:
-* Context-Diverse:
-* Context-Independent:
-* Context-Aware:
-* Location-Specific:
-* Location-
+* Context-Specific: The game will be playable on various platforms in different contexts, be it in a social space like a bus, or a personal space like at home on the couch or on a PC.
+* Context-Diverse: The game will target a diversity of context of use, including mobile devices, PC, consoles and different operating systems (Mac, Linux, Win X).
+* Context-Independent: Each version will be built specifically to the platform, so its individual parameters like UI sizing, control system, and resolution will be independent on the context of use.
+* Context-Aware: The game will be aware of its context of use and platform, as each version will be targeted at a specific platform and will scan for user input mechanism, knowing whether player is using a controller, keyboard, or built-in control system (eg. mobile touch, control stick, etc.)
+* Location-Specific: 
+* Location-Aware:
+* Transient:
+* Public/Private: 
 
 
 
