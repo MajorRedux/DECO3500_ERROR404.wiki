@@ -31,3 +31,13 @@ specific the target audience group and how can use social technology to solve th
 
 # WEEK9 FRAMEWORK
 
+#WEEK10
+Feedback:
+1. How can let the specific audiences accept the outcomes. 
+2. Rating need to do more research(personal willing).
+3. Rate can be showed by clicking button instead of directly showing at the record page.
+4. Social tech.
+5. How the record or voice detection can better help spcific users.
+6. How to recognoize the curse word whether gamer is joking or communicative aggression.
+7. No more user test.
+
