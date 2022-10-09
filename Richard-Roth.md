@@ -119,7 +119,51 @@ User Comment Analysis:
 * Unlocking new mechanics or ways to play after completing achievements is enjoyable for some users.
 * Ascension or difficulty increase can contribute to player fulfilment. 
 
-> GMTK. (2013). Roguelikes, Persistency, and Progression. Youtube.com. https://www.youtube.com/watch?v=G9FB5R4wVno
+> Brown, M. (2013). Roguelikes, Persistency, and Progression. GMTK, Youtube.com. https://www.youtube.com/watch?v=G9FB5R4wVno
+
+#### How Game Designers Solved These 11 Problems (GMTK)
+Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at problems within games and how they were overcome using iteration and prototyping.
+
+Takeaways:
+1. Often designs have fundamental design problems that are difficult to identify and solve
+2. Step back and find the root of the problem, before trying to address it first
+3. Root of the problem can have different perspectives based on the observer's background
+4. Approaches to solve problems:
+   1. Rapid Iteration: Try ideas through rapid prototypes. Identify issues and reiterate, digging down to the fundamental problem utilising results to guide the designer to the final solution.
+   2. Identify Levers: Identify what you CAN'T do to solve the problem, then use this data to identify what you CAN change, for the potential solution.
+   3. Make Big Changes: Iterate through extreme changes -> double it or cut it in half. Don't be afraid to deviate into another direction.
+   4. Flip It On It's Head: Reverse the formula to find the solution.
+   5. Find Solution Elsewhere: Stop trying to iterate on the existing solution, and make a change somewhere else. 
+   6. Solve Multiple Issues At Once: Tie multiple problems into a single solution.
+   7. Study Player Behaviour: Analyse interaction of players to derive a solution based on those behaviours.
+5. Solve problems within constraints. Best solution you can actually achieve with the time and resources available.
+6. Don't share problems with playtesters, observe them to see if the solution works.
+
+User Comments (Anonymised):
+* I feel as if the fundamentals of each of these approaches are incredibly useful techniques for all kinds of creative projects.  Great video, dude!
+   * a professor once said that before finding the requirements of a project we have to understand the needs of the user. this is very similar. like, imagine someone asked you to build a lot of shelves. when you ask why they tell you it's for books. then why not use an ebook reader? a lot of the time what we need is not what we think we need, so we have to investigate further and try different solutions.
+* The Sid Meier thing reminds me of an old engineering trick where, if you don't know the source of a problem between point A and point B, test the spot halfway between them. Then, if the problem exists there, test halfway between there and point A; otherwise test between there and point B. Repeat until you find where the problem originates. Mathematically it's the most efficient method of pinpointing the source. If halving the world had been too drastic, Meier probably would have gone back up to three quarters, and kept dialing it in until he hit the sweet spot.
+   * Also known as Binary Search, used in almost all software that need to find something in an ordered collection.
+   * Also used in the military when judging distance. It’s called bracketing.
+   * Git actually automates this with the git bisect command. You tell it a version of your code where it worked and a version where it's broken, and it steps you through testing the revisions in between to find the one where the problem was introduced.
+   * I’ve done this to find the git commit that broke something vague. Among 100s of commits, it’s a good approach if the reproduction is quick and reliable.
+   * Dichotomy in maths.
+* A good rule of thumb is to never "punish" players for avoiding or failing the thing. Keep them at baseline, but reward the people who clear the hurdle. 
+The Shovel Knight example is a great demonstration of this principle. 
+Don't punish people for checkpointing; reward people who don't. 
+Being punished is considerably less fun than not being rewarded (doubly so if you're unaware of the reward you're missing out on).
+   * I wish I had the forum post at hand, but one of the World of Warcraft devs talked about a pitfall with that relating to player perception.
+At the time, rogues had a cycling damage buff that went from +0% to +15% and back again. The original idea was that hitting big crits at the peak of the buff was just a nice bonus, but expert players could milk extra performance from their toons by carefully timing their resource use so that their heavy-hitting attacks coincided with the +15% damage window.
+On paper, it was very much one of those "reward, don't punish" systems, but they ended up having to redo it because the players stopped perceiving it as a "nice bonus" and instead started taking the potential max performance as the baseline to hit. When players inevitably mistimed their rotations, the whole specialization started feeling unsatisfying.
+   * This is true even when it's just a perspective issue, the classic example being rested xp in WoW. At first you would get 1x xp after not playing for a while, then .5x if you played a lot. Everyone hated it. Changed to 2x xp for being 'rested' and 1x otherwise (halving all the xp values from creatures so nothing really changed), now rested xp has been in the game and loved for 15 years.
+   * I once saw a talk from a developer of Marvel’s Spider-Man for PlayStation speaking about their massive performance challenges. He said something like "it's not a cutscene, it's an animated loading screen". That kind of blew my mind.
+* That Jamie Griesemer GDC talk is one of my favorite ones ever on game balance and I'm so happy you referenced it. I'd also like to point you to a Reddit post from a game designer on Riot's Legends of Runeterra in how to give effective feedback. He likened the process of giving feedback to telling your doctor the symptoms of your illness rather than straight up telling them what prescription you want. That way you tell the designers what problem to solve, but leave them to figure out the best solution. A similar anecdote was brought up in the Killer Instinct documentary from Hold Back to Block when the designer was trying to balance player feedback on how overpowered Jago was. As Mark Rosewater puts it, players are great at recognizing problems, but terrible at solving them.
+* Defining the problem is the base of UX / Product Design. You have to spend as much time with understanding the problem (discovery and define phases) as with the solution (develop and delivery phases). Also prototyping and testing are indispensable tools of the development phases. In game design this is even more important as a lots of features only can only be evaluated when you see, feel how they work, or when you see how players react.
+
+User Comment Analysis:
+* Never punish players. This comes back to positive reinforcement as opposed to negative reinforcement. Any solution needs to feel like a reward or be dressed up as a reward.
+* Don't be afraid to pivot. Sometimes the solution sits beyond the parameters set by the problem.
+* Let players and users identify the problems, then use that data to create a solution. Filter player feedback effectively.
 
 #### NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data) (Fairy Fantasy)
 NieR: Automata (NA) (2017) was released with much critical acclaim, primarily from the emotional effect the narrative and gameplay systems had on the player. After repeated playthroughs from different character perspectives, the player is presented with an ending credits top down asteroids-like mini-game, where the player needs to destroy the ending credits with the ending theme being played in the background. The mini-game is extremely difficult and almost impossible to complete, however if the player dies they are given the option to accept help from another player in an asynchronous form. This powers up the player and displays a message from the player that helped them. When the player completes the mini-game they are prompted whether they want to help another player, as they were helped, but at the cost of deleting their save game. At this point the player realises that everyone who helped them did so by sacrificing their own save game altruistically, which could be hundreds of hours of gameplay. NA is a single player game, but this asynchronous interaction with other players created an emotional high point for the entire game, which affected many players very strongly emotionally.
@@ -307,8 +351,75 @@ In terms of the mobile aspects of the project. Video games are delivered on a va
 
 ## Initial Design Solution User Evaluation [Week 8]
 
+### Iteration X: Prosocial Behaviour to Mitigate Addiction through Asynchronous Multiplayer
+The basic concept is that upon death a player needs to make a choice, which influences whether they get to keep meta resources gathered within a run. This choice is purely altruistic, but has additional implications further into the game. This was put to a panel of players and game developers for feedback.
 
+#### Sub-Iteration 1:
 
+Concept: 
+
+* When the player drops to 20% health, time slows down and they are given a binary option [Last Stand] or [Retreat]
+* If the player chooses 'Last Stand' one of three random things can happen. 1. They get a positive buff. 2. They get a negative buff. 3. Another player comes to their rescue (as an NPC. Essentially a clone of another players ship from another run when they retreated)
+* If the player survives, they continue their run. The other NPC ship will retreat again after 60 seconds.
+* If the player dies, they lose all progress from that run including meta currency, progression achievements and so on.
+* If a player retreats, they keep all their meta currency and achievements, but the run ends.
+
+Additional ideas:
+
+* Players can unlock dialogue options for their NPC selves when they rescue other players
+* Items can improve chance of positive/negative buffs or rescue
+* At the end of a run, all other player's that helped the player will show up on the end run screen
+
+Feedback (Anonymised):
+* [last stand]. Close to eating shit and dying. Chance of RNG giving you a negative buff to fuck you over even more and die anyway. Chance that NPC will just be there while you continue to take all the damage and die anyway. No idea what buffs are on offer. [retreat] Keep rewards. Get to become an npc in someone else's run. No real downsides mentioned. 'Ends the run' - yeh so does dying. Not good game design.
+* Sounds kind of annoying and over-complicated plus I would hate the RNG part. Maybe normies would like it though because they fucking love RNG.
+* Bullet heaven, but actually it's a bullet hell where you can't dodge
+* 3/10 too few graphs
+
+#### Sub-Iteration 2:
+
+Concept: 
+Only way to earn meta currency or achievements is to finish runs. 
+
+[Last Stand]
+* NPC will only spawn if the player retreated close by. Support 'zones' are marked in the game.
+* In a non-support zone player has the chance to receive a random super buff (small chance), or a random small buff (greater chance) or nothing
+* Buffs increases overall effectiveness of all ship systems, 200% for great buff and 125% for small buff.
+
+[Retreat]
+* Don't keep rewards or achievements
+* Become NPC in someone else's run
+
+Feedback:
+* Still, personally not too keen on the last stand idea. Seems like if the player is potentially reaching a butthole-clenching moment in combat, interrupting the flow of the game with a popup is not a good idea. Let the player die if they're going to die. If the goal is to add the meta-social element then the player could spend some form of meta currency to call in an NPC ship for support when they need it, or have it as a once-per-run option. Could also be cool to see the occasional wreck of other players who have died in certain areas.
+
+#### Sub-iteration 3: 
+
+Concept: 
+* When player reaches 0% HP there are two things that can happen.
+
+[Death/Destruction]
+* Player is destroyed and lose all their meta currency and progression for that run. Their wreck location is discoverable by other players, who can receive some run/meta currency and can salvage an item the destroyed player had on their ship.
+
+[Last Stand]
+* Player receives 20% HP and regeneration with a temporary shield and a power boost. Another player as an NPC appears to help them clear the wave/area. Can only happen once per run.
+
+* When player finishes the run they have two options.
+
+[Return to Base]
+* Player goes back to main menu with meta currency and progression.
+
+[Help another Player]
+* Lose all meta currency and progression, but spawn once as an NPC in another player's game.
+
+Secret Attribute:
+* There is a secret hidden attribute in the game that increases last stand chance based on the amount of times a player has sacrificed their run to help another. Basically a reward for altruism that isn't explicitly mentioned to players.
+
+Feedback:
+* Would this mean you're not actually an NPC and now you're playing multiplayer coop, or... you're just told by a screen that you helped someone else's run?
+   * I don't really want to deal with multiplayer for the initial release, so it would be the latter. But the former is a complete possibility in the future setting it up that way. Actually that would be really cool to sacrifice your game and actually help someone else.
+      * Would it? I don't see it at all.
+* If you want multiplayer, common wisdom is that you have to add it at the beginning, adding it later is a nightmare. And sacraficing your run for a screen that tells you that you helped someone else is pretty lame. If given that option I'd expect to be able to do something after choosing it.
 
 ## Prototype Iteration and Evaluation [Week 9]
 
