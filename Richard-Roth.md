@@ -1,20 +1,18 @@
-# **Conference Poster**
+# <ins>**Promotional Material**</ins>
 
-# **Promotional Material**
+# <ins>**Prototype**</ins>
 
-# **Prototype**
+# <ins>**Summary**</ins>
 
-# **Summary**
-
-## Problem
+## <ins>Problem</ins>
 
 Roguelikes are a subgenre of video games defined by permanent death, procedurally generated levels and random reward mechanisms all of which contribute to a highly replayable experience. The problem with roguelikes is that they are a single player, lacking social interaction features and experience, and they have low platform mobility, generally due to complicated control schema and complex user interaction requirements.
 
-## Opportunity Space
+## <ins>Opportunity Space</ins>
 
 Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
 
-## Methodology
+## <ins>Methodology</ins>
 
 The user-centred design will be approached in various steps, contributing to a playable prototype that simulates the design outcomes outlined by the opportunity space:
 
@@ -52,28 +50,30 @@ The user-centred design will be approached in various steps, contributing to a p
    4. Upload demo
    5. Final changes to documentation
 
-# **Process**
-## Research & Contextual Analysis [Week 7]
+# <ins>**Process**</ins>
+## <ins>Research & Contextual Analysis [Week 7]</ins>
 
 List of studies undertaken to inform the design.
 
-### Historical Taxonomic Study
+### <ins>Historical Taxonomic Study</ins>
 
 Study of historical roguelikes, their random reward mechanisms and impact on the roguelike genre.
 
-#### Rogue (1980)
+#### <ins>Rogue (1980)</ins>
 
 <img align="right" src="https://raw.githubusercontent.com/MajorRedux/DECO3500_ERROR404/main/Richard%20Roth/images/Rogue_cover.jpg">
 
 Considered to be the first roguelike and the eponym of the roguelike subgenre (Rogue Basin, 2008), Rogue pioneered many of the random reward mechanisms (RRM) found in the roguelike genre including permanent death, transient runs, procedural levels and random rewards (Toy & Wichman, 1980). The random reward mechanisms in Rogue made particular use of limiting the choice of the player, whether it be in an encounter, moving to another room/floor or when choosing a reward, to reduce the information load on the player (Miller, 1994) and to keep them engaged (Schwartz, 2005). The Berlin Interpretation created a strict guideline for what constituted a 'roguelike', but most of these factors were primarily due to technological limitations such as limited storage space forcing the use of ASCII characters or turn-based movement because of weak CPU power (Rogue Basin, 2008). Later interpretations culled these requirements, broadening the definition of roguelikes and opening it to a wider subgenre (Grey, 2013). 
 
-<img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Richard%20Roth/images/Rogue_game.jpg?raw=true">
+<img align="right" src="https://user-images.githubusercontent.com/28383340/195002059-7fedfd45-ef0b-4d2d-a9f5-69f12fbbaa4f.gif">
 
 Specific RRM that Rogue introduced (Manley, 2013) include:
 1. Emergent gameplay -> random or procedural level generation
 2. No saving
 3. Permanent death
 4. Randomised item effects (scrolls and potions)
+
+Rogue sets the underlying framework for roguelike game design.
 
 > Grey, D. (2013). Screw the Berlin Interpretation!. Gamesofgrey.com. http://www.gamesofgrey.com/blog/?p=403
 
@@ -87,23 +87,53 @@ Specific RRM that Rogue introduced (Manley, 2013) include:
 
 > Toy, M., & Wichman, G. (1980). Rogue [Computer Game]. Epyx. https://store.steampowered.com/app/1443430/Rogue/
 
-#### FTL: Faster than Light (2012)
+#### <ins>FTL: Faster than Light (2012)</ins>
 
 <img align="right" src="https://www.mobygames.com/images/covers/l/252153-ftl-faster-than-light-macintosh-front-cover.jpg">
 
-FTL: Faster than Light was created by Davis and Ma at the earliest stages of the dawn of the roguelike genre in the 2010s (2012). It incorporated a simple top down 16 bit pixel style, roguelike mechanics and modal level design to create a unique and award winning game experience. 
+FTL: Faster than Light was created by Davis and Ma at the earliest stages of the dawn of the roguelike genre in the 2010s (2012). It incorporated a simple top down 32 bit pixel style, roguelike mechanics and modal level design to create a unique and award winning game experience. FTL also had a deep level of moralistic gameplay that draws from board game experiences [Battlestar Galactica Board Game] (Lugg, 2021).
+
+FTL introduced a modal based gameplay, which was counter to the original design of roguelikes, pushing FTL closer to 'roguelites'. The modal based system was largely due to its setting, space, in which representing non-modal gameplay is much more challenging. Additionally, nodes found in the system modality provide random story and event based rewards that change based on the run, this is very similar to the randomised item effects in Rogue (1980) except they are presented as branching stories or events.
+
+<img align="right" src="https://user-images.githubusercontent.com/28383340/195001738-d15eb28f-94b0-467a-b709-8d1c0165b6c9.gif">
+
+Most interesting factor of FTL is introducing moral and ethical dilemmas to these random branching story and events. This provides additional depth to these options and weight into actions, which a player may choose to engage with or not.
+
+Specific RRM that FTL introduced:
+1. Modal game levels (local space, system, sector)
+2. Story based random rewards
+3. Event based random rewards
+
+Along with the above RRM systems, FTL follows all the RRM systems identified in Rogue (1980).
 
 > Davis, M. & Ma, J. (2012). FTL: Faster Than Light [Computer Game]. Subset Games. https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/
 
-#### Slay the Spire (2019)
+> Lugg, O. (2021). FTL: Trolley Problems in Space (Video Game Analysis). Youtube.com. https://www.youtube.com/watch?v=L2HpA5u5qKc
+
+#### <ins>Slay the Spire (2019)</ins>
 
 <img align="right" src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b7/Slay_the_spire_cover.jpg/220px-Slay_the_spire_cover.jpg">
 
+Slay the Spire (StS), developed by Giovanetti and Yano was a deckbuilding roguelike that was very similar to Rogue (1980), but had a deckbuilding/card game twist (2019). Like FTL (2012), StS was a modal experience with a battle screen and a node map in which the player could travel. What StS did differently from the two previous games was to add 'relics' which were passive upgrades that subverted underlying gameplay mechanics to change the overall experience. The deckbuilding and card game experience also significantly changed the gameplay by giving players procedurally generated characters who could be built up throughout the 'run' to provide a new and novel experience every run. These cards could also be unlocked in the meta game to grow the experience over multiple runs.
+
+The most interesting thing about StS in the development was the use of Slack and bots to gather player feedback and act on critique or game bugs (Giovanetti, 2019). Instead of using focus groups or interviews, the developers would have dedicated players on a slack channel, and any feedback would get gathered by the Slack bot and added to a document. Additionally, the team relied heavily on streamers and youtube comment to monitor the community during early access and to keep a finger on the pulse of the game and the community.
+
+Specific RRM that StS introduced:
+- 'Relics' or random passive upgrades
+- Tree based random node map 
+- Abilities and attacks drawn from a randomly generated deck
+- Meta game built on unlocking new cards
+
+> Giovanetti, A. (2019). Slay the Spire: Metrics Driven Design and Balance. GDC. https://www.youtube.com/watch?v=7rqfbvnO_H0
+
 > Giovanetti, A. & Yano, C. (2019). Slay the Spire [Computer Game]. Mega Crit Games. https://store.steampowered.com/app/646570/Slay_the_Spire/
 
-### Ethnographic Study
+### <ins>Ethnographic Study</ins>
+
 Study of the roguelike community; their views, thoughts and ideas in relation to the roguelike genre.
-#### Roguelikes, Persistency, and Progression (Game Maker's Toolkit)
+
+#### <ins>Roguelikes, Persistency, and Progression (Game Maker's Toolkit)</ins>
+
 Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at roguelikes and roguelites and their relationship to persistency and progression. This is particularly important when considering meta and hyper progression.
 
 Takeaways:
@@ -147,7 +177,7 @@ User Comment Analysis:
 
 > Brown, M. (2013). Roguelikes, Persistency, and Progression. GMTK, Youtube.com. https://www.youtube.com/watch?v=G9FB5R4wVno
 
-#### How Game Designers Solved These 11 Problems (GMTK)
+#### <ins>How Game Designers Solved These 11 Problems (GMTK)</ins>
 Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at problems within games and how they were overcome using iteration and prototyping.
 
 Takeaways:
@@ -191,7 +221,7 @@ User Comment Analysis:
 * Don't be afraid to pivot. Sometimes the solution sits beyond the parameters set by the problem.
 * Let players and users identify the problems, then use that data to create a solution. Filter player feedback effectively.
 
-#### NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data) (Fairy Fantasy)
+#### <ins>NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data) (Fairy Fantasy)</ins>
 NieR: Automata (NA) (2017) was released with much critical acclaim, primarily from the emotional effect the narrative and gameplay systems had on the player. After repeated playthroughs from different character perspectives, the player is presented with an ending credits top down asteroids-like mini-game, where the player needs to destroy the ending credits with the ending theme being played in the background. The mini-game is extremely difficult and almost impossible to complete, however if the player dies they are given the option to accept help from another player in an asynchronous form. This powers up the player and displays a message from the player that helped them. When the player completes the mini-game they are prompted whether they want to help another player, as they were helped, but at the cost of deleting their save game. At this point the player realises that everyone who helped them did so by sacrificing their own save game altruistically, which could be hundreds of hours of gameplay. NA is a single player game, but this asynchronous interaction with other players created an emotional high point for the entire game, which affected many players very strongly emotionally.
 
 This is an example of using an achievement system to create a meta social experience within a single player game.
@@ -231,7 +261,7 @@ User Comments Analysis:
 
 > Square Enix & PlatinumGames. (2017). NieR: Automata [Computer Game]. Square Enix/PlatinumGames Inc. https://store.steampowered.com/app/524220/NieRAutomata/
 
-#### Journey - Story Explanation and Analysis (Max Derrat)
+#### <ins>Journey - Story Explanation and Analysis (Max Derrat)</ins>
 
 <img align="right" src="https://user-images.githubusercontent.com/28383340/193750274-019b26c9-26b9-4b7e-9826-ea5ac945e2e7.png">
 
@@ -259,19 +289,21 @@ User Comment Analysis:
 
 > Thatgamecompany & Annapurna Interactive. (2012). Journey [Video Game]. Thatgamecompany/Annapurna Interactive. https://store.steampowered.com/app/638230/Journey/
 
-### Case Studies
+### <ins>Case Studies</ins>
 
-#### Darkest Dungeon
-#### Dragon's Dogma
-#### FTL: Faster than Light
-#### Hades
-#### Slay the Spire
+#### <ins>Darkest Dungeon</ins>
+#### <ins>Dragon's Dogma</ins>
+#### <ins>Hades</ins>
 
-### Contextual Inquiry
 
-## Requirement Plan [Week 7]
+### <ins>Contextual Inquiry</ins>
+
+## <ins>Requirement Plan [Week 7]</ins>
+
 Brief outline and plan that defines the core requirements of the project.
-### Criteria
+
+### <ins>Criteria</ins>
+
 * **Purpose:** Innovative project that provides insight and realistic idea of how social and mobile technologies can be used in an aspect of problem domain.
 * **Prototype:** Balances functionality and simulation to provide interaction with intended experience.
 * **Pitch:** Effectively explains project.
@@ -291,19 +323,25 @@ Brief outline and plan that defines the core requirements of the project.
 ** Other relevant work outputs
 * **Design Process:** Clearly and concisely communicates user-centred process evidenced through critical research and creative design
 * **Style:** Fluent, literate, coherent, logical structure.
-### Structure
+
+### <ins>Structure</ins>
+
 * **Conference poster:** Link
 * **Promotional material:** Link
 * **Prototype:** Link and instructions for use
 * **Summary:** Problem and opportunity space and how it was addressed (methodology).
 * **Process:** How problem was approached (images, captions, limitations, relevant theory).
-### Restrictions & Requirements
+
+### <ins>Restrictions & Requirements</ins>
+
 * Link how project integrates with other members of group
 * Max 1000 words. References excluded. APA 7 reference style.
 
-## Design Plan [Week 7]
+## <ins>Design Plan [Week 7]</ins>
+
 Brief outline of the design plan which will detail the process for the project based on social and mobile computing research, analysis and synthesis.
-### Process
+
+### <ins>Process</ins>
 
 <img align="right" src="https://user-images.githubusercontent.com/28383340/194042186-2361ab21-4ef0-43f2-be45-5e677a62c23d.jpg">
 
@@ -350,17 +388,17 @@ Mobile should target any or more these areas:
 
 Any solution will be integrated into BrightStar: Last Stand (BS:LS), so there is an added restriction of the solution being implementable and adding to the user experience of BS:LS. A potential solution must also integrate random reward mechanisms in some fashion.
 
-## Initial Design Solution and Low Fidelity Prototyping [Week 8]
+## <ins>Initial Design Solution and Low Fidelity Prototyping [Week 8]</ins>
 
 
 
 
 
-## Initial Design Solution User Evaluation [Week 8]
+## <ins>Initial Design Solution User Evaluation [Week 8]</ins>
 
 
 
-## Prototype Iteration [Week 9]
+## <ins>Prototype Iteration [Week 9]</ins>
 
 ![initial_design_solution_iteration1](https://user-images.githubusercontent.com/28383340/194182114-ab9ebaae-dbde-41e8-8569-f0eb28316091.jpg)
 
@@ -381,12 +419,12 @@ In terms of the mobile aspects of the project. Video games are delivered on a va
 * Transient:
 * Public/Private: 
 
-## Pivoted Prototype Evaluation and Critique [Week 9]
+## <ins>Pivoted Prototype Evaluation and Critique [Week 9]</ins>
 
-### Iteration 1: Prosocial Behaviour to Mitigate Addiction through Asynchronous Multiplayer
+### <ins>Iteration 1: Prosocial Behaviour to Mitigate Addiction through Asynchronous Multiplayer</ins>
 The basic concept is that upon death a player needs to make a choice, which influences whether they get to keep meta resources gathered within a run. This choice is purely altruistic, but has additional implications further into the game. This was put to a panel of players and game developers for feedback.
 
-#### Sub-Iteration 1:
+#### <ins>Sub-Iteration 1:</ins>
 
 Concept: 
 
@@ -408,7 +446,7 @@ Feedback (Anonymised):
 * Bullet heaven, but actually it's a bullet hell where you can't dodge
 * 3/10 too few graphs
 
-#### Sub-Iteration 2:
+#### <ins>Sub-Iteration 2:</ins>
 
 Concept: 
 Only way to earn meta currency or achievements is to finish runs. 
@@ -425,7 +463,7 @@ Only way to earn meta currency or achievements is to finish runs.
 Feedback:
 * Still, personally not too keen on the last stand idea. Seems like if the player is potentially reaching a butthole-clenching moment in combat, interrupting the flow of the game with a popup is not a good idea. Let the player die if they're going to die. If the goal is to add the meta-social element then the player could spend some form of meta currency to call in an NPC ship for support when they need it, or have it as a once-per-run option. Could also be cool to see the occasional wreck of other players who have died in certain areas.
 
-#### Sub-iteration 3: 
+#### <ins>Sub-iteration 3: </ins>
 
 Concept: 
 * When player reaches 0% HP there are two things that can happen.
@@ -453,8 +491,8 @@ Feedback:
       * Would it? I don't see it at all.
 * If you want multiplayer, common wisdom is that you have to add it at the beginning, adding it later is a nightmare. And sacraficing your run for a screen that tells you that you helped someone else is pretty lame. If given that option I'd expect to be able to do something after choosing it.
 
-## Final Prototype Iteration [Week 10]
+## <ins>Final Prototype Iteration [Week 10]</ins>
 
-## Final Prototype Evaluation [Week 11]
+## <ins>Final Prototype Evaluation [Week 11]</ins>
 
-## Presentation [Week 12]
+## <ins>Presentation [Week 12]</ins>
