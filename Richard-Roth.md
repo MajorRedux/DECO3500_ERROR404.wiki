@@ -5,13 +5,20 @@
 # **Prototype**
 
 # **Summary**
+
 ## Problem
+
 Roguelikes are a subgenre of video games defined by permanent death, procedurally generated levels and random reward mechanisms all of which contribute to a highly replayable experience. The problem with roguelikes is that they are a single player, lacking social interaction features and experience, and they have low platform mobility, generally due to complicated control schema and complex user interaction requirements.
+
 ## Opportunity Space
+
 Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
+
 ## Methodology
+
 The user-centred design will be approached in various steps, contributing to a playable prototype that simulates the design outcomes outlined by the opportunity space:
-1. **Research and Analysis:** [Week 7]
+
+1. **Research and Contextual Analysis:** [Week 7]
    1. Historical taxonomy study into RRMs in Roguelikes.
    2. Ethnographic study into the roguelike community.
    3. Case studies of specific roguelikes which will inform the design of new RRM systems addressing social and mobile computing.
@@ -46,11 +53,16 @@ The user-centred design will be approached in various steps, contributing to a p
    5. Final changes to documentation
 
 # **Process**
-## Research [Week 7]
+## Research & Contextual Analysis [Week 7]
+
 List of studies undertaken to inform the design.
+
 ### Historical Taxonomic Study
+
 Study of historical roguelikes, their random reward mechanisms and impact on the roguelike genre.
+
 #### Rogue (1980)
+
 <img align="right" src="https://raw.githubusercontent.com/MajorRedux/DECO3500_ERROR404/main/Richard%20Roth/images/Rogue_cover.jpg">
 
 Considered to be the first roguelike and the eponym of the roguelike subgenre (Rogue Basin, 2008), Rogue pioneered many of the random reward mechanisms (RRM) found in the roguelike genre including permanent death, transient runs, procedural levels and random rewards (Toy & Wichman, 1980). The random reward mechanisms in Rogue made particular use of limiting the choice of the player, whether it be in an encounter, moving to another room/floor or when choosing a reward, to reduce the information load on the player (Miller, 1994) and to keep them engaged (Schwartz, 2005). The Berlin Interpretation created a strict guideline for what constituted a 'roguelike', but most of these factors were primarily due to technological limitations such as limited storage space forcing the use of ASCII characters or turn-based movement because of weak CPU power (Rogue Basin, 2008). Later interpretations culled these requirements, broadening the definition of roguelikes and opening it to a wider subgenre (Grey, 2013). 
@@ -74,6 +86,20 @@ Specific RRM that Rogue introduced (Manley, 2013) include:
 > Schwartz. (2005). The paradox of choice : why more is less (1st paperback edition.). Harper Perennial.
 
 > Toy, M., & Wichman, G. (1980). Rogue [Computer Game]. Epyx. https://store.steampowered.com/app/1443430/Rogue/
+
+#### FTL: Faster than Light (2012)
+
+<img align="right" src="https://www.mobygames.com/images/covers/l/252153-ftl-faster-than-light-macintosh-front-cover.jpg">
+
+FTL: Faster than Light was created by Davis and Ma at the earliest stages of the dawn of the roguelike genre in the 2010s (2012). It incorporated a simple top down 16 bit pixel style, roguelike mechanics and modal level design to create a unique and award winning game experience. 
+
+> Davis, M. & Ma, J. (2012). FTL: Faster Than Light [Computer Game]. Subset Games. https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/
+
+#### Slay the Spire (2019)
+
+<img align="right" src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b7/Slay_the_spire_cover.jpg/220px-Slay_the_spire_cover.jpg">
+
+> Giovanetti, A. & Yano, C. (2019). Slay the Spire [Computer Game]. Mega Crit Games. https://store.steampowered.com/app/646570/Slay_the_Spire/
 
 ### Ethnographic Study
 Study of the roguelike community; their views, thoughts and ideas in relation to the roguelike genre.
@@ -293,8 +319,6 @@ The design phases for this project will be as follows:
 
 > International Standards Organisation. (2019). Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems. ISO 9241-210:2019. https://www.iso.org/standard/77520.html
 
-## Initial Design Solution and Low Fidelity Prototyping [Week 8]
-
 <img align="right" src="https://user-images.githubusercontent.com/28383340/194188819-0847da94-2f9c-4d14-b298-070d28028ccd.jpg">
 
 The reality of this project is that its primary success metrics are defined by the marking rubric for the project assignment. This is broadly outlined by the Requirements section. The requirements target three key aspects that the project should target; innovation, insight and realism. In terms of this project, these aspects are understood as:
@@ -326,9 +350,21 @@ Mobile should target any or more these areas:
 
 Any solution will be integrated into BrightStar: Last Stand (BS:LS), so there is an added restriction of the solution being implementable and adding to the user experience of BS:LS. A potential solution must also integrate random reward mechanisms in some fashion.
 
+## Initial Design Solution and Low Fidelity Prototyping [Week 8]
+
+
+
+
+
+## Initial Design Solution User Evaluation [Week 8]
+
+
+
+## Prototype Iteration [Week 9]
+
 ![initial_design_solution_iteration1](https://user-images.githubusercontent.com/28383340/194182114-ab9ebaae-dbde-41e8-8569-f0eb28316091.jpg)
 
-The initial design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Darkest Dungeon, and platform mobility , inspired by Slay the Spire and FTL. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
+The pivoted design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Darkest Dungeon, and platform mobility , inspired by Slay the Spire and FTL. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
 * Awareness: The helped player is aware that other players are playing and thus, is aware they were helped by another player who sacrificed their run to help someone else. This encourages the player into 'pay it forward' behaviour when they get deeper into the game.
 * Collaboration: More experienced and advanced players will sacrifice their runs to help newer players, thus creating a cycle of collaboration and mutual assistance towards a common goal (fully completing the game).
 * Articulation work: Players, over successive runs, become aware of how to maximise runs and achieve high scores and achievements. At some point, they will require assistance from other players, thus the 'run sacrifice' becomes part of the articulation toward the final goal.
@@ -345,13 +381,9 @@ In terms of the mobile aspects of the project. Video games are delivered on a va
 * Transient:
 * Public/Private: 
 
+## Pivoted Prototype Evaluation and Critique [Week 9]
 
-
-
-
-## Initial Design Solution User Evaluation [Week 8]
-
-### Iteration X: Prosocial Behaviour to Mitigate Addiction through Asynchronous Multiplayer
+### Iteration 1: Prosocial Behaviour to Mitigate Addiction through Asynchronous Multiplayer
 The basic concept is that upon death a player needs to make a choice, which influences whether they get to keep meta resources gathered within a run. This choice is purely altruistic, but has additional implications further into the game. This was put to a panel of players and game developers for feedback.
 
 #### Sub-Iteration 1:
@@ -420,10 +452,6 @@ Feedback:
    * I don't really want to deal with multiplayer for the initial release, so it would be the latter. But the former is a complete possibility in the future setting it up that way. Actually that would be really cool to sacrifice your game and actually help someone else.
       * Would it? I don't see it at all.
 * If you want multiplayer, common wisdom is that you have to add it at the beginning, adding it later is a nightmare. And sacraficing your run for a screen that tells you that you helped someone else is pretty lame. If given that option I'd expect to be able to do something after choosing it.
-
-## Prototype Iteration and Evaluation [Week 9]
-
-## Advanced Prototype Evaluation and Critique [Week 9]
 
 ## Final Prototype Iteration [Week 10]
 
