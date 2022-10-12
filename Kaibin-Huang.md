@@ -11,14 +11,14 @@ How to tap on a nearby Pokémon to see details of the species
 It is easy to distract users on the road and cause traffic accidents or accidents.
 
 DC: Batman Bat-Tech Edition
-It is a breakout-type game. The game map is projected to the real world through the phone camera and can be equipped. Players can also decorate themselves according to the front camera.
+It is a breakout-type game. The game map is projected into the real world through the phone camera and can be equipped. Players can also decorate themselves according to the front camera.
 
 dis：
 The game mode is too single so players will not play for a long time.
 The graphics are too simple and not attractive enough for players
 
 interview: 
-the interviewee said they want to have more interaction with virtual pets or avatars in the game, and they also want to add some social methods into the game, so that they can easily and conveniently team up and communicate with each other. And interviewee wants to add some skill trees, battle system, and rank, and show some beautiful equipment in the system. 
+the interviewee said they want to have more interaction with virtual pets or avatars in the game, and they also want to add some social methods into the game, so that they can easily and conveniently team up and communicate with each other. And interviewee wants to add some skill trees, a battle system, and rank, and show some beautiful equipment in the system. 
 
 Project
 device: AR glass and Smartphone with AR function
@@ -46,3 +46,9 @@ At the same time, the application can be recorded, or connected with other smart
 In the game, users can select a safe place to duel, and choose nearby friends to fight. Or you can choose a place to trade items.
 
 The prop warehouse and the prop exchange page need to be designed and tested by several rounds of users to determine the final version.
+
+# Week10
+Tutors' feedback:
+1. The prototype is too similar to Pokemon go
+2. Lack of some function to motivate users to go out to do some exercise. Because the user is using the software to start exercising, rather than using the software to motivate the user to exercise, this is different.
+3. 
