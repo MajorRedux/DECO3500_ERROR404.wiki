@@ -1,5 +1,39 @@
 # <ins>**Promotional Material**</ins>
 
+## <ins>**Pitch**</ins>
+
+Specifications: 60 second oral pitch (Max 180 words)
+
+## <ins>**Kickstarter Video**</ins>
+
+Specifications: 3 minutes
+
+## <ins>**Website**</ins>
+
+[BrightStar Universe Website](https://sites.google.com/ikaridojo.com/brightstar/home)
+
+![bsu_website](https://user-images.githubusercontent.com/28383340/196022920-a856e93a-610a-4ffb-9cd4-337dbf429e9b.png)
+
+## <ins>**Brochure**</ins>
+
+## <ins>**Poster**</ins>
+
+Specifications: A2 page size (420mm * 594mm) portrait
+
+## <ins>**Social Media Presence**</ins>
+
+### <ins>**Itch.IO Page**</ins>
+
+[BrightStar: Last Stand Itch.IO Page](https://ikaridojo.itch.io/brightstar-last-stand)
+
+![itchIO_page](https://user-images.githubusercontent.com/28383340/196022743-b57b2000-6f57-40e7-8a43-d2e32d36ce76.png)
+
+### <ins>**Facebook Page**</ins>
+
+[BrightStar Universe Facebook Page](https://www.facebook.com/brightstaruniverse)
+
+![facebook_page](https://user-images.githubusercontent.com/28383340/196022468-87e22fa2-49f5-40df-a585-b6e480602b97.png)
+
 # <ins>**Prototype**</ins>
 
 # <ins>**Summary**</ins>
