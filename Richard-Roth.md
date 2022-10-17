@@ -19,9 +19,20 @@ Specifications: 3 minutes
 
 Specifications: A4 (Landscape, Trifold)
 
+![brochure_outside_web](https://user-images.githubusercontent.com/28383340/196197810-21b671a6-2754-44f2-8a98-3391a261bc00.png)
+<div align="center"><i>BrightStar: Last Stand Asynchronous Cross-Platform Prosocial Interaction System Brochure Outside</i></div>
+
+<br>
+
+![brochure_inside_web](https://user-images.githubusercontent.com/28383340/196197837-e9e8517e-ea72-466c-b0c3-b76a4e575f75.png)
+<div align="center"><i>BrightStar: Last Stand Asynchronous Cross-Platform Prosocial Interaction System Brochure Inside</i></div>
+
 ## <ins>**Poster**</ins>
 
 Specifications: A2 page size (420mm * 594mm) portrait
+
+![poster_web](https://user-images.githubusercontent.com/28383340/196198434-1ee5ed39-643f-4278-8de2-8095067d6623.png)
+<div align="center"><i>BrightStar: Last Stand Asynchronous Cross-Platform Prosocial Interaction System Poster</i></div>
 
 ## <ins>**Business Cards**</ins>
 
