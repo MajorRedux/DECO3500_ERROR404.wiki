@@ -13,12 +13,23 @@ Specifications: 3 minutes
 [BrightStar Universe Website](https://sites.google.com/ikaridojo.com/brightstar/home)
 
 ![bsu_website](https://user-images.githubusercontent.com/28383340/196022920-a856e93a-610a-4ffb-9cd4-337dbf429e9b.png)
+<div align="center"><i>BrightStar Universe Home Page</i></div>
 
 ## <ins>**Brochure**</ins>
+
+Specifications: A4 (Landscape, Trifold)
 
 ## <ins>**Poster**</ins>
 
 Specifications: A2 page size (420mm * 594mm) portrait
+
+## <ins>**Business Cards**</ins>
+
+Business cards used to promote the project.
+
+![ikariGames_businessCard_front](https://user-images.githubusercontent.com/28383340/196089739-4b3e9672-5f32-49e3-b148-604d0ac3c3c0.png)
+
+![ikariGames_businessCard_back2](https://user-images.githubusercontent.com/28383340/196089746-2cca3fa2-0079-459e-a7e2-2ffdc041cd5c.png)
 
 ## <ins>**Social Media Presence**</ins>
 
@@ -38,11 +49,17 @@ Specifications: A2 page size (420mm * 594mm) portrait
 
 # <ins>**Summary**</ins>
 
+## <ins>Domain</ins>
+
+Digital Entertainment Experience and Engagement
+
 ## <ins>Problem</ins>
 
-Roguelikes are a subgenre of video games defined by permanent death, procedurally generated levels and random reward mechanisms all of which contribute to a highly replayable experience. The problem with roguelikes is that they are a single player, lacking social interaction features and experience, and they have low platform mobility, generally due to complicated control schema and complex user interaction requirements.
+Roguelikes are a subgenre of video games defined by permanent death, procedurally generated levels and random reward mechanisms all of which contribute to a deep level of player engagement and a highly replayable experience. The problem is that roguelikes are a single player experience, lacking social interaction features and interaction, and they have low platform mobility, generally due to complicated control schema and complex user interaction requirements.
 
 ## <ins>Opportunity Space</ins>
+
+
 
 Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
 
