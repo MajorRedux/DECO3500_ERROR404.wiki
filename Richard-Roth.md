@@ -4,6 +4,14 @@
 
 Specifications: 60 second oral pitch (Max 180 words)
 
+Problem:
+
+Multiplayer games are extremely difficult to implement for small independent games development studios because they require complex net code, additional overheads and expensive expertise. 
+
+Solution:
+
+
+
 ## <ins>**Kickstarter Video**</ins>
 
 Specifications: 3 minutes
@@ -76,9 +84,7 @@ Roguelikes are a subgenre of video games defined by permanent death, procedurall
 
 ## <ins>Opportunity Space</ins>
 
-
-
-Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
+Last Stand (LS), developed by Ikari is a roguelike bullet heaven set in space. LS required an innovative and novel system to integrate a multiplayer experience across multiple platforms without having to implement synchronous multiplayer or to drastically alter existing systems and mechanics. These requirements and restrictions are primarily due to the imminent release of the game and additionally due to limited resources and development budget.
 
 ## <ins>Methodology</ins>
 
@@ -125,7 +131,7 @@ List of studies undertaken to inform the design.
 
 ### <ins>Historical Taxonomic Study</ins>
 
-Study of historical roguelikes, their random reward mechanisms and impact on the roguelike genre.
+An initial study of historical roguelikes, their random reward mechanisms (RRMs) and impact on the roguelike genre was undertaken to gain a deeper understanding of RRMs and how they would influence the initial design solution.
 
 #### <ins>Rogue (1980)</ins>
 
@@ -195,99 +201,6 @@ Specific RRM that StS introduced:
 > Giovanetti, A. (2019). Slay the Spire: Metrics Driven Design and Balance. GDC. https://www.youtube.com/watch?v=7rqfbvnO_H0
 
 > Giovanetti, A. & Yano, C. (2019). Slay the Spire [Computer Game]. Mega Crit Games. https://store.steampowered.com/app/646570/Slay_the_Spire/
-
-### <ins>Ethnographic Study</ins>
-
-Study of the roguelike community; their views, thoughts and ideas in relation to the roguelike genre.
-
-#### <ins>Roguelikes, Persistency, and Progression (Game Maker's Toolkit)</ins>
-
-Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at roguelikes and roguelites and their relationship to persistency and progression. This is particularly important when considering meta and hyper progression.
-
-Takeaways:
-1. Roguelikes -> 
-   1. \+ Focus on Skill
-   2. \+ No barriers to victory
-   3. \- Unchanging difficulty
-   4. \- No progression
-2. Roguelites ->
-   1. \+ Every run has meaning
-   2. \+ Anyone can win
-   3. \- Artificial barriers to victory
-   4. \- Ambiguity over player skill
-3. Advancement through Meta Progression ->
-   1. Additional variety through unlocks
-   2. New characters
-   3. Advantages and disadvantages for unlocks
-   4. Cosmetic upgrades and rewards
-   5. Lore unlocked through items found in game world
-   6. Meta narrative advancement
-   7. Don't keep resources when you lose
-   8. Meta level challenges
-4. Social Features ->
-   1. Leaderboards for runs
-
-User Comments (Anonymised):
-* About that "weirdo backwards difficulty curve": That is only true if you look at the game as a whole over multiple runs. In each single run, the difficulty increases the longer you play. What's important, is that you as a player are constantly challenged. If your character is stronger on the 20th run you will get further in the game, but you will also have to play through harder levels which only now you are equipped to beat. To me that's just rewarding game design.
-* Fact is I don't play those games for the feeling of "achieving something by my skills" but rather for the pleasure of playing and discovering things.
-* I like Hades' approach to the difficulty curve, first letting you power up, then unlocking extra difficulty (including restricting the previous power ups) after you've beaten the game.
-* Most good roguelites make up that weird difficulty curve with increasing enemy strength and complexity. Compare the enemies from the hell area in Rogue Legacy to the ones in the first few rooms and its night and day. The attack patterns and more complex and deal more damage, as well as having more health, thus demanding more skill of the player to beat them. - Woah Now
-* I like how FTL has a lot of different cruiser designs and layouts, each of which provide entirely new ways to play.
-   * Yep, kind of same with Slay the spire. These two are one of my all time favorites.
-* I really prefer lites because I feel like I'm progressing towards something even if I dont totally finish the run.  I think currently the best roguelite I've played is Hades.  Yes the upgrades you unlock do make you a lot more powerful but they do eventually reach a max and once you beat the finally boss for the first time you unlock difficulty modifiers so lots of players can feel like they still beat the game but then players who want more can bring the dificulty curve back up to wherever they want to.  It's kinda like the inverse of an assist mode.
-* You should have mentioned that a few of the games you mentioned include mechanics that allow players to increase the difficulty,  even after significant improvements to either their skill or characters. Slay the Spire with ascension mode, Dead Cells eith god cells and Hades with the pact of punishment.
-
-User Comment Analysis:
-* Discovery is an important factor for some users.
-* Additional unlocks after completing the base game are favoured.
-* Unlocking new mechanics or ways to play after completing achievements is enjoyable for some users.
-* Ascension or difficulty increase can contribute to player fulfilment. 
-
-> Brown, M. (2013). Roguelikes, Persistency, and Progression. GMTK, Youtube.com. https://www.youtube.com/watch?v=G9FB5R4wVno
-
-#### <ins>How Game Designers Solved These 11 Problems (GMTK)</ins>
-Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at problems within games and how they were overcome using iteration and prototyping.
-
-Takeaways:
-1. Often designs have fundamental design problems that are difficult to identify and solve
-2. Step back and find the root of the problem, before trying to address it first
-3. Root of the problem can have different perspectives based on the observer's background
-4. Approaches to solve problems:
-   1. Rapid Iteration: Try ideas through rapid prototypes. Identify issues and reiterate, digging down to the fundamental problem utilising results to guide the designer to the final solution.
-   2. Identify Levers: Identify what you CAN'T do to solve the problem, then use this data to identify what you CAN change, for the potential solution.
-   3. Make Big Changes: Iterate through extreme changes -> double it or cut it in half. Don't be afraid to deviate into another direction.
-   4. Flip It On It's Head: Reverse the formula to find the solution.
-   5. Find Solution Elsewhere: Stop trying to iterate on the existing solution, and make a change somewhere else. 
-   6. Solve Multiple Issues At Once: Tie multiple problems into a single solution.
-   7. Study Player Behaviour: Analyse interaction of players to derive a solution based on those behaviours.
-5. Solve problems within constraints. Best solution you can actually achieve with the time and resources available.
-6. Don't share problems with playtesters, observe them to see if the solution works.
-
-User Comments (Anonymised):
-* I feel as if the fundamentals of each of these approaches are incredibly useful techniques for all kinds of creative projects.  Great video, dude!
-   * a professor once said that before finding the requirements of a project we have to understand the needs of the user. this is very similar. like, imagine someone asked you to build a lot of shelves. when you ask why they tell you it's for books. then why not use an ebook reader? a lot of the time what we need is not what we think we need, so we have to investigate further and try different solutions.
-* The Sid Meier thing reminds me of an old engineering trick where, if you don't know the source of a problem between point A and point B, test the spot halfway between them. Then, if the problem exists there, test halfway between there and point A; otherwise test between there and point B. Repeat until you find where the problem originates. Mathematically it's the most efficient method of pinpointing the source. If halving the world had been too drastic, Meier probably would have gone back up to three quarters, and kept dialing it in until he hit the sweet spot.
-   * Also known as Binary Search, used in almost all software that need to find something in an ordered collection.
-   * Also used in the military when judging distance. It’s called bracketing.
-   * Git actually automates this with the git bisect command. You tell it a version of your code where it worked and a version where it's broken, and it steps you through testing the revisions in between to find the one where the problem was introduced.
-   * I’ve done this to find the git commit that broke something vague. Among 100s of commits, it’s a good approach if the reproduction is quick and reliable.
-   * Dichotomy in maths.
-* A good rule of thumb is to never "punish" players for avoiding or failing the thing. Keep them at baseline, but reward the people who clear the hurdle. 
-The Shovel Knight example is a great demonstration of this principle. 
-Don't punish people for checkpointing; reward people who don't. 
-Being punished is considerably less fun than not being rewarded (doubly so if you're unaware of the reward you're missing out on).
-   * I wish I had the forum post at hand, but one of the World of Warcraft devs talked about a pitfall with that relating to player perception.
-At the time, rogues had a cycling damage buff that went from +0% to +15% and back again. The original idea was that hitting big crits at the peak of the buff was just a nice bonus, but expert players could milk extra performance from their toons by carefully timing their resource use so that their heavy-hitting attacks coincided with the +15% damage window.
-On paper, it was very much one of those "reward, don't punish" systems, but they ended up having to redo it because the players stopped perceiving it as a "nice bonus" and instead started taking the potential max performance as the baseline to hit. When players inevitably mistimed their rotations, the whole specialization started feeling unsatisfying.
-   * This is true even when it's just a perspective issue, the classic example being rested xp in WoW. At first you would get 1x xp after not playing for a while, then .5x if you played a lot. Everyone hated it. Changed to 2x xp for being 'rested' and 1x otherwise (halving all the xp values from creatures so nothing really changed), now rested xp has been in the game and loved for 15 years.
-   * I once saw a talk from a developer of Marvel’s Spider-Man for PlayStation speaking about their massive performance challenges. He said something like "it's not a cutscene, it's an animated loading screen". That kind of blew my mind.
-* That Jamie Griesemer GDC talk is one of my favorite ones ever on game balance and I'm so happy you referenced it. I'd also like to point you to a Reddit post from a game designer on Riot's Legends of Runeterra in how to give effective feedback. He likened the process of giving feedback to telling your doctor the symptoms of your illness rather than straight up telling them what prescription you want. That way you tell the designers what problem to solve, but leave them to figure out the best solution. A similar anecdote was brought up in the Killer Instinct documentary from Hold Back to Block when the designer was trying to balance player feedback on how overpowered Jago was. As Mark Rosewater puts it, players are great at recognizing problems, but terrible at solving them.
-* Defining the problem is the base of UX / Product Design. You have to spend as much time with understanding the problem (discovery and define phases) as with the solution (develop and delivery phases). Also prototyping and testing are indispensable tools of the development phases. In game design this is even more important as a lots of features only can only be evaluated when you see, feel how they work, or when you see how players react.
-
-User Comment Analysis:
-* Never punish players. This comes back to positive reinforcement as opposed to negative reinforcement. Any solution needs to feel like a reward or be dressed up as a reward.
-* Don't be afraid to pivot. Sometimes the solution sits beyond the parameters set by the problem.
-* Let players and users identify the problems, then use that data to create a solution. Filter player feedback effectively.
 
 #### <ins>NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data) (Fairy Fantasy)</ins>
 NieR: Automata (NA) (2017) was released with much critical acclaim, primarily from the emotional effect the narrative and gameplay systems had on the player. After repeated playthroughs from different character perspectives, the player is presented with an ending credits top down asteroids-like mini-game, where the player needs to destroy the ending credits with the ending theme being played in the background. The mini-game is extremely difficult and almost impossible to complete, however if the player dies they are given the option to accept help from another player in an asynchronous form. This powers up the player and displays a message from the player that helped them. When the player completes the mini-game they are prompted whether they want to help another player, as they were helped, but at the cost of deleting their save game. At this point the player realises that everyone who helped them did so by sacrificing their own save game altruistically, which could be hundreds of hours of gameplay. NA is a single player game, but this asynchronous interaction with other players created an emotional high point for the entire game, which affected many players very strongly emotionally.
@@ -446,9 +359,9 @@ Social should target any or more of these areas:
 
 Mobile should target any or more these areas:
 * Context-specific: Does the user gain satisfaction from the specific context of use of the app
-* Context-diverse: 
-* Context-independent:
-* Context-aware: 
+* Context-diverse: Does the app cover a diverse range of contexts (ie. platforms)
+* Context-independent: Is the app independent from certain contexts, can it function without that context
+* Context-aware: Is the app aware of its surroundings through sensory data or input
 * Location-specific: Is the app functionality specific to the user location
 * Location-aware: Does the app know about the environment of the user
 * Transience: Is the app experience repeatable and unchanging, or unique and can only be experienced once
@@ -456,19 +369,146 @@ Mobile should target any or more these areas:
 
 Any solution will be integrated into BrightStar: Last Stand (BS:LS), so there is an added restriction of the solution being implementable and adding to the user experience of BS:LS. A potential solution must also integrate random reward mechanisms in some fashion.
 
+## <ins>Research & Contextual Analysis [Week 8]</ins>
+
+### <ins>Ethnographic Research</ins>
+
+Additional research undertaken into the roguelike community; their views, thoughts and ideas in relation to the roguelike genre. The purpose of this research was to gain a better understanding of users and players, and what was most important for them in regard to the genre, to gain a deeper insight into possible design solutions.
+
+#### <ins>Roguelikes, Persistency, and Progression (Game Maker's Toolkit)</ins>
+
+Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at roguelikes and roguelites and their relationship to persistency and progression. This is particularly important when considering meta and hyper progression.
+
+Takeaways:
+1. Roguelikes -> 
+   1. \+ Focus on Skill
+   2. \+ No barriers to victory
+   3. \- Unchanging difficulty
+   4. \- No progression
+2. Roguelites ->
+   1. \+ Every run has meaning
+   2. \+ Anyone can win
+   3. \- Artificial barriers to victory
+   4. \- Ambiguity over player skill
+3. Advancement through Meta Progression ->
+   1. Additional variety through unlocks
+   2. New characters
+   3. Advantages and disadvantages for unlocks
+   4. Cosmetic upgrades and rewards
+   5. Lore unlocked through items found in game world
+   6. Meta narrative advancement
+   7. Don't keep resources when you lose
+   8. Meta level challenges
+4. Social Features ->
+   1. Leaderboards for runs
+
+User Comments (Anonymised):
+* About that "weirdo backwards difficulty curve": That is only true if you look at the game as a whole over multiple runs. In each single run, the difficulty increases the longer you play. What's important, is that you as a player are constantly challenged. If your character is stronger on the 20th run you will get further in the game, but you will also have to play through harder levels which only now you are equipped to beat. To me that's just rewarding game design.
+* Fact is I don't play those games for the feeling of "achieving something by my skills" but rather for the pleasure of playing and discovering things.
+* I like Hades' approach to the difficulty curve, first letting you power up, then unlocking extra difficulty (including restricting the previous power ups) after you've beaten the game.
+* Most good roguelites make up that weird difficulty curve with increasing enemy strength and complexity. Compare the enemies from the hell area in Rogue Legacy to the ones in the first few rooms and its night and day. The attack patterns and more complex and deal more damage, as well as having more health, thus demanding more skill of the player to beat them. - Woah Now
+* I like how FTL has a lot of different cruiser designs and layouts, each of which provide entirely new ways to play.
+   * Yep, kind of same with Slay the spire. These two are one of my all time favorites.
+* I really prefer lites because I feel like I'm progressing towards something even if I dont totally finish the run.  I think currently the best roguelite I've played is Hades.  Yes the upgrades you unlock do make you a lot more powerful but they do eventually reach a max and once you beat the finally boss for the first time you unlock difficulty modifiers so lots of players can feel like they still beat the game but then players who want more can bring the dificulty curve back up to wherever they want to.  It's kinda like the inverse of an assist mode.
+* You should have mentioned that a few of the games you mentioned include mechanics that allow players to increase the difficulty,  even after significant improvements to either their skill or characters. Slay the Spire with ascension mode, Dead Cells eith god cells and Hades with the pact of punishment.
+
+User Comment Analysis:
+* Discovery is an important factor for some users.
+* Additional unlocks after completing the base game are favoured.
+* Unlocking new mechanics or ways to play after completing achievements is enjoyable for some users.
+* Ascension or difficulty increase can contribute to player fulfilment. 
+
+> Brown, M. (2013). Roguelikes, Persistency, and Progression. GMTK, Youtube.com. https://www.youtube.com/watch?v=G9FB5R4wVno
+
+#### <ins>How Game Designers Solved These 11 Problems (GMTK)</ins>
+Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at problems within games and how they were overcome using iteration and prototyping.
+
+Takeaways:
+1. Often designs have fundamental design problems that are difficult to identify and solve
+2. Step back and find the root of the problem, before trying to address it first
+3. Root of the problem can have different perspectives based on the observer's background
+4. Approaches to solve problems:
+   1. Rapid Iteration: Try ideas through rapid prototypes. Identify issues and reiterate, digging down to the fundamental problem utilising results to guide the designer to the final solution.
+   2. Identify Levers: Identify what you CAN'T do to solve the problem, then use this data to identify what you CAN change, for the potential solution.
+   3. Make Big Changes: Iterate through extreme changes -> double it or cut it in half. Don't be afraid to deviate into another direction.
+   4. Flip It On It's Head: Reverse the formula to find the solution.
+   5. Find Solution Elsewhere: Stop trying to iterate on the existing solution, and make a change somewhere else. 
+   6. Solve Multiple Issues At Once: Tie multiple problems into a single solution.
+   7. Study Player Behaviour: Analyse interaction of players to derive a solution based on those behaviours.
+5. Solve problems within constraints. Best solution you can actually achieve with the time and resources available.
+6. Don't share problems with playtesters, observe them to see if the solution works.
+
+User Comments (Anonymised):
+* I feel as if the fundamentals of each of these approaches are incredibly useful techniques for all kinds of creative projects.  Great video, dude!
+   * a professor once said that before finding the requirements of a project we have to understand the needs of the user. this is very similar. like, imagine someone asked you to build a lot of shelves. when you ask why they tell you it's for books. then why not use an ebook reader? a lot of the time what we need is not what we think we need, so we have to investigate further and try different solutions.
+* The Sid Meier thing reminds me of an old engineering trick where, if you don't know the source of a problem between point A and point B, test the spot halfway between them. Then, if the problem exists there, test halfway between there and point A; otherwise test between there and point B. Repeat until you find where the problem originates. Mathematically it's the most efficient method of pinpointing the source. If halving the world had been too drastic, Meier probably would have gone back up to three quarters, and kept dialing it in until he hit the sweet spot.
+   * Also known as Binary Search, used in almost all software that need to find something in an ordered collection.
+   * Also used in the military when judging distance. It’s called bracketing.
+   * Git actually automates this with the git bisect command. You tell it a version of your code where it worked and a version where it's broken, and it steps you through testing the revisions in between to find the one where the problem was introduced.
+   * I’ve done this to find the git commit that broke something vague. Among 100s of commits, it’s a good approach if the reproduction is quick and reliable.
+   * Dichotomy in maths.
+* A good rule of thumb is to never "punish" players for avoiding or failing the thing. Keep them at baseline, but reward the people who clear the hurdle. 
+The Shovel Knight example is a great demonstration of this principle. 
+Don't punish people for checkpointing; reward people who don't. 
+Being punished is considerably less fun than not being rewarded (doubly so if you're unaware of the reward you're missing out on).
+   * I wish I had the forum post at hand, but one of the World of Warcraft devs talked about a pitfall with that relating to player perception.
+At the time, rogues had a cycling damage buff that went from +0% to +15% and back again. The original idea was that hitting big crits at the peak of the buff was just a nice bonus, but expert players could milk extra performance from their toons by carefully timing their resource use so that their heavy-hitting attacks coincided with the +15% damage window.
+On paper, it was very much one of those "reward, don't punish" systems, but they ended up having to redo it because the players stopped perceiving it as a "nice bonus" and instead started taking the potential max performance as the baseline to hit. When players inevitably mistimed their rotations, the whole specialization started feeling unsatisfying.
+   * This is true even when it's just a perspective issue, the classic example being rested xp in WoW. At first you would get 1x xp after not playing for a while, then .5x if you played a lot. Everyone hated it. Changed to 2x xp for being 'rested' and 1x otherwise (halving all the xp values from creatures so nothing really changed), now rested xp has been in the game and loved for 15 years.
+   * I once saw a talk from a developer of Marvel’s Spider-Man for PlayStation speaking about their massive performance challenges. He said something like "it's not a cutscene, it's an animated loading screen". That kind of blew my mind.
+* That Jamie Griesemer GDC talk is one of my favorite ones ever on game balance and I'm so happy you referenced it. I'd also like to point you to a Reddit post from a game designer on Riot's Legends of Runeterra in how to give effective feedback. He likened the process of giving feedback to telling your doctor the symptoms of your illness rather than straight up telling them what prescription you want. That way you tell the designers what problem to solve, but leave them to figure out the best solution. A similar anecdote was brought up in the Killer Instinct documentary from Hold Back to Block when the designer was trying to balance player feedback on how overpowered Jago was. As Mark Rosewater puts it, players are great at recognizing problems, but terrible at solving them.
+* Defining the problem is the base of UX / Product Design. You have to spend as much time with understanding the problem (discovery and define phases) as with the solution (develop and delivery phases). Also prototyping and testing are indispensable tools of the development phases. In game design this is even more important as a lots of features only can only be evaluated when you see, feel how they work, or when you see how players react.
+
+User Comment Analysis:
+* Never punish players. This comes back to positive reinforcement as opposed to negative reinforcement. Any solution needs to feel like a reward or be dressed up as a reward.
+* Don't be afraid to pivot. Sometimes the solution sits beyond the parameters set by the problem.
+* Let players and users identify the problems, then use that data to create a solution. Filter player feedback effectively.
+
+
 ## <ins>Initial Design Solution and Low Fidelity Prototyping [Week 8]</ins>
 
+Initially, the RRM taxonomy studies will influence the direction of the design solution. Looking at games like Vampire Survivors, Hades, Risk of Rain, Rogue and Monster Train will provide insight into systems and opportunities to develop a new and novel idea.
 
+![design_thoughts_week8](https://user-images.githubusercontent.com/28383340/196349455-4b2c208d-def8-42c3-9631-da5069426982.jpg)
+<div align="center"><i> Initial Design Thoughts </i></div>
 
+A mechanism that many modal roguelikes use is a node graph map to traverse the overworld. This is modification of the connections between rooms found in Rogue (1980) which preserves the random reward mechanisms by providing discrete and restricted movement to a limited number of linked nodes. This concept could be applied to the 'mobile' aspect of the course as travel between various nodes. There is however a question of how this can address the 'social' aspect of the course.
 
+![initial_design_solution_week8](https://user-images.githubusercontent.com/28383340/196352136-eae52a50-d742-4485-8e5c-ed1d4904429a.jpg)
+<div align="center"><i> Initial Design Solution </i></div>
 
 ## <ins>Initial Design Solution User Evaluation [Week 8]</ins>
 
+### <ins>Tutor Feedback from Initial Design Solution</ins>
 
+The reaction from tutors was mixed regarding the design solution. Some were not impressed while others suggested there was room for pivot regarding the idea. The challenge is targeting both social and mobile aspects of the course with a new and novel idea that can be feasibly implemented into BrightStar: Last Stand. Perhaps the dark pattern and addiction angle is not suited to the course's requirements.
+
+![tutor_feedback_week8](https://user-images.githubusercontent.com/28383340/196350577-96b2e6b7-24c6-416b-8bbc-9326fda5809a.jpg)
+<div align="center"><i>Feedback Notes from Week 8 Stand-up Meeting</i></div>
+
+Tutor Feedback (Anonymised):
+* Assuming Streamers will stream the game and have an effect on users or players is too much of a stretch and too many steps to justify 'social' interaction or the requirements of the social aspect of the course
+* Social does not refer to society, but rather interaction between people. The design solution requires some form of synchronous or asynchronous social interaction.
+* Don't need to gather feedback from specific groups ie. game developers. Any users or players are acceptable.
+* In regard to dark patterns and addiction, the social effect of youtubers gambling in video games is something else that can be explored.
+
+### <ins>User Feedback from Initial Design Solution</ins>
+
+An initial low fidelity prototype was drawn up and put to users for feedback and assessment. The idea was to integrate a polar node map into BrightStar: Last Stand with some rule modifications to the way the game was played.
+
+![discreteCardBasedSolution_week8](https://user-images.githubusercontent.com/28383340/196356788-90e84e54-88a4-4897-ab4b-c8604dc12075.jpg)
+<div align="center"><i>Feedback Notes from Week 8 Stand-up Meeting</i></div>
 
 ## <ins>Prototype Iteration [Week 9]</ins>
 
-![initial_design_solution_iteration1](https://user-images.githubusercontent.com/28383340/194182114-ab9ebaae-dbde-41e8-8569-f0eb28316091.jpg)
+![design_solution_week9](https://user-images.githubusercontent.com/28383340/196349085-9ad7ea30-fd5d-4bb5-adb5-6190be9153f3.jpg)
+<div align="center"><i> Design Solution Pivot Week 9</i></div> 
+
+### Responding to Requirement Criteria
+
+Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
+
+### Linking to Criteria
 
 The pivoted design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Darkest Dungeon, and platform mobility , inspired by Slay the Spire and FTL. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
 * Awareness: The helped player is aware that other players are playing and thus, is aware they were helped by another player who sacrificed their run to help someone else. This encourages the player into 'pay it forward' behaviour when they get deeper into the game.
@@ -482,10 +522,10 @@ In terms of the mobile aspects of the project. Video games are delivered on a va
 * Context-Diverse: The game will target a diversity of context of use, including mobile devices, PC, consoles and different operating systems (Mac, Linux, Win X).
 * Context-Independent: Each version will be built specifically to the platform, so its individual parameters like UI sizing, control system, and resolution will be independent on the context of use.
 * Context-Aware: The game will be aware of its context of use and platform, as each version will be targeted at a specific platform and will scan for user input mechanism, knowing whether player is using a controller, keyboard, or built-in control system (eg. mobile touch, control stick, etc.)
-* Location-Specific: 
-* Location-Aware:
-* Transient:
-* Public/Private: 
+* Location-Specific: Each version of the game is tailored to the platform (through Unity builds).
+* Location-Aware: Each version of the game is aware of its platform.
+* Transient: Each run is transient as an assisting player assists only once, thus making the run unique.
+* Public/Private: Players will be able to enjoy the game privately, but engage with public systems/features if they wish.
 
 ## <ins>Pivoted Prototype Evaluation and Critique [Week 9]</ins>
 
