@@ -22,7 +22,7 @@ Specifications: A4 (Landscape, Trifold)
 ![brochure_outside_web](https://user-images.githubusercontent.com/28383340/196197810-21b671a6-2754-44f2-8a98-3391a261bc00.png)
 <div align="center"><i>BrightStar: Last Stand Asynchronous Cross-Platform Prosocial Interaction System Brochure Outside</i></div>
 
-<br>
+<br></br>
 
 ![brochure_inside_web](https://user-images.githubusercontent.com/28383340/196197837-e9e8517e-ea72-466c-b0c3-b76a4e575f75.png)
 <div align="center"><i>BrightStar: Last Stand Asynchronous Cross-Platform Prosocial Interaction System Brochure Inside</i></div>
@@ -39,8 +39,12 @@ Specifications: A2 page size (420mm * 594mm) portrait
 Business cards used to promote the project.
 
 ![ikariGames_businessCard_front](https://user-images.githubusercontent.com/28383340/196089739-4b3e9672-5f32-49e3-b148-604d0ac3c3c0.png)
+<div align="center"><i>Business Card Front</i></div>
+
+<br></br>
 
 ![ikariGames_businessCard_back2](https://user-images.githubusercontent.com/28383340/196089746-2cca3fa2-0079-459e-a7e2-2ffdc041cd5c.png)
+<div align="center"><i>Business Card Back</i></div>
 
 ## <ins>**Social Media Presence**</ins>
 
@@ -49,12 +53,14 @@ Business cards used to promote the project.
 [BrightStar: Last Stand Itch.IO Page](https://ikaridojo.itch.io/brightstar-last-stand)
 
 ![itchIO_page](https://user-images.githubusercontent.com/28383340/196022743-b57b2000-6f57-40e7-8a43-d2e32d36ce76.png)
+<div align="center"><i>BrightStar: Last Stand Itch.IO page</i></div>
 
 ### <ins>**Facebook Page**</ins>
 
 [BrightStar Universe Facebook Page](https://www.facebook.com/brightstaruniverse)
 
 ![facebook_page](https://user-images.githubusercontent.com/28383340/196022468-87e22fa2-49f5-40df-a585-b6e480602b97.png)
+<div align="center"><i>BrightStar Universe Facebook Page</i></div>
 
 # <ins>**Prototype**</ins>
 
