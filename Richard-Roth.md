@@ -456,6 +456,12 @@ Tutor Feedback (Anonymised):
 * Don't need to gather feedback from specific groups ie. game developers. Any users or players are acceptable.
 * In regard to dark patterns and addiction, the social effect of youtubers gambling in video games is something else that can be explored.
 
+Feedback Analysis:
+* Linking addiction to a social interaction will be challenging. I should research areas in which addiction is helped/supported by social interaction. Perhaps Alcoholics Anonymous meetings or drug addiction support groups may be a source of inspiration.
+* Social interaction can be asynchronous, such as email or messaging. One example that does come to mind is Chess by email way back at the dawn of the internet. Chess players would start a game and each move would be sent by email, which the other player could respond to with a return email. This may be a good foundation for an asynchronous social interaction idea.
+* I should maximise my user feedback and evaluation, so I should target any group, whether it be developers, casual users or players. 
+* Youtube video game gambling videos is too far out of scope for my domain. It's also an area I don't have that much experience in.
+
 ### <ins>User Feedback from Initial Design Solution</ins>
 
 An initial low fidelity prototype was drawn up and put to users for feedback and assessment. The idea was to integrate a polar node map into BrightStar: Last Stand with some rule modifications to the way the game was played.
@@ -467,6 +473,12 @@ User Feedback (Anonymised):
 * Additional prototyping should be undertaken to test the validity of the idea. A user actually needs to play it to make an estimation of the effectiveness of its engagement.
 * The low fidelity prototype is very good at demonstrating the idea and its flow.
 
+Feedback Analysis:
+* I will need to create more prototyping material to more accurately explain my idea and increase the quality of feedback.
+* I may need to make limited high fidelity prototypes for user testing.
+
+### <ins>User Feedback from Initial Design Solution Supplemental Material</ins>
+
 According to the feedback, additional prototyping was undertaken to ideate on the design solution and expand on the concept.
 
 ![node_maps_week8](https://user-images.githubusercontent.com/28383340/196572425-c5660cc4-d12e-4e01-9396-d4cd6df0af73.jpg)
@@ -476,7 +488,11 @@ According to the feedback, additional prototyping was undertaken to ideate on th
 <div align="center"><i>Node Map Ideation Supplemental</i></div><br>
 
 User Feedback (Anonymised):
-
+* I think you could have nodes placed on rings, and have those rings rotate based on some "time" variable as part os some semi-turn based planning stage, so you could still have your "wait" option to have some nodes rotate closer, or have some nodes taking more "time".
+   * I tried this on a previous project and it gets very messy, both in code and in gameplay. The design I listed out was focused heavily on ease of implementation. Basically, the camera is centred on the current the player and current node. When the player hits the 'wait' button, the entire star system rotates (based on rotational velocity of each planet/moon/asteroid belt relative to star). The nodes themselves are generated randomly based on angle and distance from the star and distance to the player, with their meta data generated last. This way the generation between the actual physical system and the game system are completely divorced, improving modularity and reducing implementation difficulty.
+   * From a design perspective, I want to give players maximum control. Things only happen after player input. Having the system move dynamically or semi-real time is only going to confuse smooth brains.
+* You could also have some sort of "scanning" mechanic for showing more nodes to players
+   * Yeah, I would love to include this, but I'm still on the fence. It adds another layer of implementation complexity, but provides additional dimensionality to the game. I'll add it to my 'additional features' list.
 
 ## <ins>Pivot Research & Contextual Analysis [Week 9]</ins>
 
@@ -610,6 +626,10 @@ Feedback (Anonymised):
 * Bullet heaven, but actually it's a bullet hell where you can't dodge
 * 3/10 too few graphs
 
+Feedback Analysis:
+* Providing a negative outcome for a player when they are close to losing is a poor design choice. There should only be choices that mitigate losing.
+* Overcomplicated game mechanics could detract from the primary purpose of the system.
+
 #### <ins>Sub-Iteration 2:</ins>
 
 Concept: 
@@ -626,6 +646,11 @@ Only way to earn meta currency or achievements is to finish runs.
 
 Feedback (Anonymised):
 * Still, personally not too keen on the last stand idea. Seems like if the player is potentially reaching a butthole-clenching moment in combat, interrupting the flow of the game with a popup is not a good idea. Let the player die if they're going to die. If the goal is to add the meta-social element then the player could spend some form of meta currency to call in an NPC ship for support when they need it, or have it as a once-per-run option. Could also be cool to see the occasional wreck of other players who have died in certain areas.
+
+Feedback Analysis:
+* Having other player wrecks lying around would be a very interesting way to provide an additional layer of asynchronous social interaction
+* Avoid pop-ups or menus that interrupt the flow of play
+* Make the meta-social elements optional or opt-in
 
 #### <ins>Sub-iteration 3: </ins>
 
@@ -655,8 +680,13 @@ Feedback (Anonymised):
       * Would it? I don't see it at all.
 * If you want multiplayer, common wisdom is that you have to add it at the beginning, adding it later is a nightmare. And sacraficing your run for a screen that tells you that you helped someone else is pretty lame. If given that option I'd expect to be able to do something after choosing it.
 
+Feedback Analysis:
+* The sacrifice at the end of the run could be an interesting gateway to including synchronous multiplayer features (down the line)
+* There is contention as to whether the sacrifice without any reward would interest players. Perhaps that is the point? Perhaps sacrifice should not be rewarded. Perhaps the reward is hidden or subtle. Things to think about.
+
 ## <ins>Finalised Prototype Iteration [Week 10]</ins>
 
+### <ins>Stand-up Feedback</ins>
 The final design solution was put to tutors for feedback in Week 10 before commencing into the implementation phase.
 
 ![tutor_feedback_week10](https://user-images.githubusercontent.com/28383340/196574501-02aa5765-6fe5-4151-8840-cb46c70bb1a9.jpg)
@@ -667,6 +697,16 @@ Tutor Feedback (Anonymised):
 * Increasing user engagement is too vague for a goal.
 * The iteration process needs to be visible.
 * I will need a statement of IP somewhere in the documentation.
+
+Feedback Analysis:
+* I should focus on the problem and solution. The problem should be clear and the solution should be discrete and simple to understand. No vagueness as to the purpose of the project.
+* The solution needs to be within the domain, but can sit within its own sub-domain.
+* Should have showed the tutors my documentation. Well, they'll get to see it at the end I guess.
+* I can get the statement of IP from copyright.org.au
+
+### <ins>Final Prototype Mechanics and Features</ins>
+
+
 
 ## <ins>Final Prototype Evaluation [Week 11]</ins>
 
