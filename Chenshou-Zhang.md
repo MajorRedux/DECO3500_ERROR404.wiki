@@ -1,4 +1,9 @@
-# WEEK8
+## Prototype: https://www.canva.com/design/DAFOFWIy0zE/OhTT97UJVFT9-xwWyw9Snw/view?utm_content=DAFOFWIy0zE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+## Poster:
+
+## Process
+###  WEEK8
 Based on the project that I demonstrated in the project concept proposal, I have finished these tasks:
 1. Did background research and current existing solutions.
 
@@ -25,13 +30,11 @@ For cons, such as CSGO or PUBG, there's no in-game chat box since these are comp
 
 For the next stage before WEEK9， I will continue to follow my weekly project plan. Besides, I will keep doing an interview about my initial prototype and collect their feedback. 
 
-# WEEK8 STANDUP
+### WEEK8 STANDUP
 Feedback:
 specific the target audience group and how can use social technology to solve this problem.
 
-# WEEK9 FRAMEWORK
-
-#WEEK10
+### WEEK10
 Feedback:
 1. How can let the specific audiences accept the outcomes. 
 2. Rating need to do more research(personal willing).
@@ -39,5 +42,16 @@ Feedback:
 4. Social tech.
 5. How the record or voice detection can better help spcific users.
 6. How to recognoize the curse word whether gamer is joking or communicative aggression.
-7. No more user test.
+
+### WEEK11
+Based on last week's standup feedback, I made some changes:
+1. In order to let the target audience accept the outcomes in a reasonable way, I decide to remove the rating function since the rating function may cause a different user experience after the user receive the rate point. Therefore, I decide to remove this function and implement a new function on the voice detect page. This new function can let the user share their voice record to the communication channel with the public, the length of voice record can be selected by the user with signed or anonymous.
+
+2. The final concept of social tech is a new function that I mentioned above which allows user to share their voice record with other users at the communication channel. The record will not only contain the user's in-game voice but also include the whole conversation with other team members in-game. Therefore, the user can share with other people if the user thought there are some interesting conversations with teammates.
+
+3. The motivation for the target audience is this application can help user record their in-game voice communication and give the user an opportunity to review their voice communication. In this circumstance, the user can find out where or whose word is the trigger that let the user angry or laugh. Besides, sharing the audio record with other people could be an interesting thing since the user can hear different kinds of in-game voice communication and write their comments in some interesting notes. Even though some users do not interest in the voice detection function, after experiencing the communication channel and hearing some other voice, these people will be attracted by the voice detection function.
+ 
+## Summary
+The subdomain under the group super domain is how to use in-game voice detection to help bad-temper better monitor and control their temper. After a few rounds of iteration based on the feedback from tutors, the final concept is designing an application that contains two main sections. One section is the communication section, under this section users can post their thoughts and share individual detected records with other users. Another section is in-game voice detection, under this section users can record their in-game voice communication on mobile devices and the system will detect user's voice contains curse words. In-game voice communication is different from real-world communication because sometimes team members will speak some curse words to encourage each other, but this application system also will recognise these words and pick them up as the detected record. Users can post these records on the communication channel with their comments. Such as this voice record help me record what I said when I was in a competitive video game and I even did not notice I said it like this. 
+The social way of my design concept is the connection between the communication channel and the voice detection function. Specifically, the user can share their detected voice record to the communication channel with other users and get feedback from them. Besides, some users may not be interested in the voice detection function so they will not use this application. But in the communication channel, these users who are not willing to use the voice detection function can hear other voice record notes posted by the user. The note with voice record will be a new advertising method that attracts the user to experience the voice detection function.
 
