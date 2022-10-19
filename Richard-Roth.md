@@ -86,7 +86,7 @@ Roguelikes are a subgenre of video games defined by permanent death, procedurall
 
 Last Stand (LS), developed by Ikari is a roguelike bullet heaven set in space. LS required an innovative and novel system to integrate a multiplayer experience across multiple platforms without having to implement synchronous multiplayer or to drastically alter existing systems and mechanics. These requirements and restrictions are primarily due to the imminent release of the game and additionally due to limited resources and development budget.
 
-## <ins>Methodology</ins>
+## <ins>Methodology (Planned)</ins>
 
 The user-centred design will be approached in various steps, contributing to a playable prototype that simulates the design outcomes outlined by the opportunity space:
 
@@ -124,7 +124,46 @@ The user-centred design will be approached in various steps, contributing to a p
    4. Upload demo
    5. Final changes to documentation
 
+## <ins>Methodology (Actual)</ins>
+
+During the design, development and evaluation processes, the methodology evolved to include additional research and a pivot in Week 9. The list below represents the actual project methodology in chronological order.
+
+1. **Research and Contextual Analysis:** [Week 7]
+   1. Historical taxonomy study into RRMs in Roguelikes.
+   2. Ethnographic study into the roguelike community.
+   3. Case studies of specific roguelikes which will inform the design of new RRM systems addressing social and mobile computing.
+2. **Design and Requirement Plan:** [Week 7]
+   1. Write a brief requirement plan to understand key deliverables.
+   2. Write a design plan that incorporates findings from research and analysis and outlines project system designs.
+3. **Design and Early Prototyping:** [Week 8]
+   1. Sketches and diagrams of integrated social and mobile RRMs.
+   2. Wireframes and interaction diagrams of systems.
+4. **Critique and Initial Evaluation:** [Week 8]
+   1. Present systems to users for feedback.
+   2. Critique summary and analysis.
+5. **Prototype Iteration and Evaluation:** [Week 9]
+   1. Convert designs into interactable paper prototypes.
+   2. Create interview process
+6. **Advanced Prototype Evaluation and Critique:** [Week 9]
+   1. Present paper prototypes to users for feedback.
+   2. Critique summary and analysis.
+7. **Final Prototype Iteration:** [Week 10]
+   1. Convert paper prototypes into digital prototype
+   2. Integrate into game
+   3. Internal testing
+8. **Final Prototype Evaluation:** [Week 11]
+   1. Present digital prototype to users
+   2. Gather and summarise feedback
+   3. Final analysis of prototype and systems
+9. **Presentation:** [Week 12]
+   1. Create advertising material
+   2. Create kickstarter video
+   3. Setup website
+   4. Upload demo
+   5. Final changes to documentation
+
 # <ins>**Process**</ins>
+
 ## <ins>Research & Contextual Analysis [Week 7]</ins>
 
 List of studies undertaken to inform the design.
@@ -202,73 +241,6 @@ Specific RRM that StS introduced:
 
 > Giovanetti, A. & Yano, C. (2019). Slay the Spire [Computer Game]. Mega Crit Games. https://store.steampowered.com/app/646570/Slay_the_Spire/
 
-#### <ins>NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data) (Fairy Fantasy)</ins>
-NieR: Automata (NA) (2017) was released with much critical acclaim, primarily from the emotional effect the narrative and gameplay systems had on the player. After repeated playthroughs from different character perspectives, the player is presented with an ending credits top down asteroids-like mini-game, where the player needs to destroy the ending credits with the ending theme being played in the background. The mini-game is extremely difficult and almost impossible to complete, however if the player dies they are given the option to accept help from another player in an asynchronous form. This powers up the player and displays a message from the player that helped them. When the player completes the mini-game they are prompted whether they want to help another player, as they were helped, but at the cost of deleting their save game. At this point the player realises that everyone who helped them did so by sacrificing their own save game altruistically, which could be hundreds of hours of gameplay. NA is a single player game, but this asynchronous interaction with other players created an emotional high point for the entire game, which affected many players very strongly emotionally.
-
-This is an example of using an achievement system to create a meta social experience within a single player game.
-
-![Nier_endingE](https://user-images.githubusercontent.com/28383340/193745485-7063c04b-da21-4e28-8496-6c9f89c47570.jpg)
-
-Any NA player who has completed the game has an extremely strong emotional response to the ending theme and video of the ending credits. This is evidenced by comments made by users in response to Fairy Fantasy's video, detailing the ending of the game (2017).
-
-User Comments (Anonymised):
-* I actually cried. When you see “data has been lost” you know someone else sacrificed themselves to help you. Dozens to hundreds of hours sacrificed to help you, a total stranger. To help you never admit that life is pointless.
-The single singer becoming a chorus as we become united....
-Simply beautiful.
-   * At that moment, I felt supported and loved... I did not cry cus I was too shocked during the ending... Hope I could be a support to other people
-   * What does it mean when it says you will support someone? In what way?
-   * Your save data is used to help someone else in that segment of the credits fight. Your data could be the ship that takes the blow that saves another player from dying. It's beautiful.
-* This ending was self healing. I’ve always been a person who would deny help whenever being offered. Sometimes, people reacted poorly when I rejected help. While playing, I had that same mentality and just kept going on my own until I gave up. This game made me realize that it’s okay to reach out for help. Thank you whoever you are that sacrificed their save data.
-* The ending is just so unique it makes the game a true masterpiece. Everything will eventually ends, However, it's not about the end, but the struggle within the circle, the journey. That's why when you reach the end. It's time for all of your progress to be deleted, so you can now start to be in the circle, from the start, again. This whole game is a metaphor for life and how meaningless everything is. But in the end, you get to pass all of what you have achieved to help the future generations.
-* If somebody told me before that an "end game credit boss fight" would be so emotional I would have never believed it.
-* I got actual tears when my helpers came, and the music changed. And I lost all my data to become a helper in turn.
-* It's a beautiful gesture that you can give up all your progress to help a complete stranger at an ordeal you'll never witness. I did it gladly. Amazing game.
-* “Perhaps we now understand that not everything has to have an answer” That line broke me, for some reason.
-* My favorite thing about this is the true morality of giving up your save data. There is no special ending to it. No quest reward. No exp. Nothing. You gain NOTHING one exchange for EVERYTHING. It is genuinely out if the goodness of your heart. You loose it all to help someone you don't know. Thats what I like about it.
-* Even after a year later, this always brings tears to my eyes. Such a perfect game to bring players together in such a wholesome way. The music is literally unbeatable. I can't stop crying from this game. I hope whoever had my data's help passed the ending. God bless you all, the players. NieR is not a game made this popular from the creators. No... it's the players who make this game amazing. And I love it.
-* Late to the party.  When I had previous players help me I was crying and it was all I could do to keep my stuff together. I sacrificed my save immediately and I hope I helped someone, you have my help and my love.  This game warns you, the people you help you might dislike.  It also taught us we are all family
-* Not going to lie, I cried when my helpers came for the first time, and when I replyed the game and saw that there were still people out there helping others, I cried again.
-* For me it felt like the game finally started when I deleted my save to become a helper.
-* it has been 3 years... I am still not over this game, I will never recover from the experience of it...
-* I had network features turned off so I would always try to beat square enix with no helpers. I never got past the marketing division.
-
-User Comments Analysis:
-* Users had a very strong emotional response to the ending credits, not because it was an emotional experience, but because it tied in so well to the context of the game and the struggles the player faced while playing the game
-* Generally, users were willing to altruistically delete their save file for no reward, knowing that it was purely to help someone else. This created a strong emotional response in users who made the sacrifice.
-* The social experience is asynchronous, as the other player who comes to assist the player is not actually present in the experience, but only an echo with a message and a gameplay trigger. Despite its simplicity, it is a very effective tool for evoking an emotional response and making the game memorable and critically acclaimed. 
-* It was a highly creative use for a segment of a game that most people skip or don't read. It gave weight to the ending credits and ensured players would stay to the end to gain a benefit from the experience.
-
-> Fairy Fantasy. (2017). NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data). Youtube.com. https://www.youtube.com/watch?v=WCmnOvidOn8&t=1044s
-
-> Square Enix & PlatinumGames. (2017). NieR: Automata [Computer Game]. Square Enix/PlatinumGames Inc. https://store.steampowered.com/app/524220/NieRAutomata/
-
-#### <ins>Journey - Story Explanation and Analysis (Max Derrat)</ins>
-
-<img align="right" src="https://user-images.githubusercontent.com/28383340/193750274-019b26c9-26b9-4b7e-9826-ea5ac945e2e7.png">
-
-Journey released in 2012 was an adventure game where the player would travel through a desert  world, explore and uncover secrets. Journey was released as a single player game, but what most players didn't know was that they could encounter other players in the world and travel together. As there was no feature for players to communicate, many players assumed that these other characters were non-player characters or guides created by the game to assist them. This lead to emergent social gameplay where two real human players would interact with each other assuming the other was a programmed part of the game. It also demonstrated that by limiting interaction, it was possible to create a social experience, even if the player assumed they were playing a single player game with a non-player character (Derrat, 2019).
-
-User Comments (Anonymised): 
-* the first time completing it i tought the other toon that sticked with me was a npc. hooked after i knew it was another person
-   * DUDE... I was exactly the same. When I got to the end of the credits and I saw people's names popped up, my mind was BLOWN.
-   * same here, just played it for the first time last night and never realized it was another player playing with me until the end. My question is how that works since you don’t meet this second character until you get to that part of the game? Does this mean if a third player was playing the game and they met me or you then we would be the second character?
-   * You can meet a new player in every section of the game, so long as they are in the same area as you are at that time. If you keep up with one another it's possible to play with the same person the entire game, if you lose contact you can play with a different person in every single area.
-* I just played Journey for the first time today, and it was a beautiful experience.  I met a traveler not soon after the first altar, I just didn't know it until they pinged me to follow them.  We started to communicate back and forth with each other, eventually giving each other the ability to fly in formation.  They were very helpful in pinging for artifacts to extend our time in flight, but the trials that awaited us made me care even more when I screwed up by accidentally getting ourselves spotted, but only he was scooped up and his scarf was torn.  I stood by him to make sure he and I would make it through, even in the bitter cold near the end, we pinged each other to keep warm and survive more of those creatures lurking around.  We eventually made it to the end, and I was thankful to have such a faithful companion alongside me.
-* When it comes to your partner, the game is very beautiful. I played this game for the first time yesterday and I had no idea I would have a companion through out my journey. While there were several places that I had gotten lost, they were patient and waited for me to find them. I noticed that their cloth has more symbols on it which lead me to believe that they were my guide through the world to show me where I needed to go. When it comes to the red cloth creatures being the messiah, I believe that the one with more symbols on their cloth are the others guide. To help them free themselves which allows the other player to help others. This game was so beautiful and I am glad I was paired with a partner that had shown me through it.
-* The companion part is the most powerful to me. To learn it was a real person made me feel bad for leaving a few people when I went away. But knowing they were real made me want to stay with them and play longer. A metaphor for reality, when people are around us they can keep us going more than when we are alone. We need each other more than anything
-* I played the majority of the game with one person till we got to the end, I wondered who he was but I considered him my friend. We supported each other by lighting each other up so we could fly and we waited on the other when one of us fell behind. I saw the credits to the end and was given the name of my companion. 
-* Jumped in to find the last scarf upgrade I was missing, fully intending to log out straight after that. Met a fellow wanderer and ended up playing though the entire game again, because I didn't want to leave them. That's Journey.
-* I kept playing and playing because I didn’t want to leave my partner alone
-
-User Comment Analysis:
-* Many players didn't even realise they were playing with other players until it was pointed out in the end credits
-* The assisting player added another dimension to the experience, deepening the player's engagement with the game
-* Most players would support each other, wait for each other and try to complete the game together. This created a social experience despite the limited communication tools available to the player.
-* There was a strong emotional response when meeting and leaving other players, whether the player themselves knew they were human or thought they were NPCs
-
-> Derrat, M. (2019). Journey - Story Explanation and Analysis. Youtube.com. https://www.youtube.com/watch?v=8DsK3eTrMGM
-
-> Thatgamecompany & Annapurna Interactive. (2012). Journey [Video Game]. Thatgamecompany/Annapurna Interactive. https://store.steampowered.com/app/638230/Journey/
 
 ### <ins>Case Studies</ins>
 
@@ -369,7 +341,7 @@ Mobile should target any or more these areas:
 
 Any solution will be integrated into BrightStar: Last Stand (BS:LS), so there is an added restriction of the solution being implementable and adding to the user experience of BS:LS. A potential solution must also integrate random reward mechanisms in some fashion.
 
-## <ins>Research & Contextual Analysis [Week 8]</ins>
+## <ins>Additional Research & Contextual Analysis [Week 8]</ins>
 
 ### <ins>Ethnographic Research</ins>
 
@@ -464,7 +436,6 @@ User Comment Analysis:
 * Don't be afraid to pivot. Sometimes the solution sits beyond the parameters set by the problem.
 * Let players and users identify the problems, then use that data to create a solution. Filter player feedback effectively.
 
-
 ## <ins>Initial Design Solution and Low Fidelity Prototyping [Week 8]</ins>
 
 Initially, the RRM taxonomy studies will influence the direction of the design solution. Looking at games like Vampire Survivors, Hades, Risk of Rain, Rogue and Monster Train will provide insight into systems and opportunities to develop a new and novel idea.
@@ -498,6 +469,76 @@ An initial low fidelity prototype was drawn up and put to users for feedback and
 
 ![discreteCardBasedSolution_week8](https://user-images.githubusercontent.com/28383340/196356788-90e84e54-88a4-4897-ab4b-c8604dc12075.jpg)
 <div align="center"><i>Feedback Notes from Week 8 Stand-up Meeting</i></div>
+
+## <ins>Pivot Research & Contextual Analysis [Week 9]</ins>
+
+#### <ins>NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data) (Fairy Fantasy)</ins>
+NieR: Automata (NA) (2017) was released with much critical acclaim, primarily from the emotional effect the narrative and gameplay systems had on the player. After repeated playthroughs from different character perspectives, the player is presented with an ending credits top down asteroids-like mini-game, where the player needs to destroy the ending credits with the ending theme being played in the background. The mini-game is extremely difficult and almost impossible to complete, however if the player dies they are given the option to accept help from another player in an asynchronous form. This powers up the player and displays a message from the player that helped them. When the player completes the mini-game they are prompted whether they want to help another player, as they were helped, but at the cost of deleting their save game. At this point the player realises that everyone who helped them did so by sacrificing their own save game altruistically, which could be hundreds of hours of gameplay. NA is a single player game, but this asynchronous interaction with other players created an emotional high point for the entire game, which affected many players very strongly emotionally.
+
+This is an example of using an achievement system to create a meta social experience within a single player game.
+
+![Nier_endingE](https://user-images.githubusercontent.com/28383340/193745485-7063c04b-da21-4e28-8496-6c9f89c47570.jpg)
+
+Any NA player who has completed the game has an extremely strong emotional response to the ending theme and video of the ending credits. This is evidenced by comments made by users in response to Fairy Fantasy's video, detailing the ending of the game (2017).
+
+User Comments (Anonymised):
+* I actually cried. When you see “data has been lost” you know someone else sacrificed themselves to help you. Dozens to hundreds of hours sacrificed to help you, a total stranger. To help you never admit that life is pointless.
+The single singer becoming a chorus as we become united....
+Simply beautiful.
+   * At that moment, I felt supported and loved... I did not cry cus I was too shocked during the ending... Hope I could be a support to other people
+   * What does it mean when it says you will support someone? In what way?
+   * Your save data is used to help someone else in that segment of the credits fight. Your data could be the ship that takes the blow that saves another player from dying. It's beautiful.
+* This ending was self healing. I’ve always been a person who would deny help whenever being offered. Sometimes, people reacted poorly when I rejected help. While playing, I had that same mentality and just kept going on my own until I gave up. This game made me realize that it’s okay to reach out for help. Thank you whoever you are that sacrificed their save data.
+* The ending is just so unique it makes the game a true masterpiece. Everything will eventually ends, However, it's not about the end, but the struggle within the circle, the journey. That's why when you reach the end. It's time for all of your progress to be deleted, so you can now start to be in the circle, from the start, again. This whole game is a metaphor for life and how meaningless everything is. But in the end, you get to pass all of what you have achieved to help the future generations.
+* If somebody told me before that an "end game credit boss fight" would be so emotional I would have never believed it.
+* I got actual tears when my helpers came, and the music changed. And I lost all my data to become a helper in turn.
+* It's a beautiful gesture that you can give up all your progress to help a complete stranger at an ordeal you'll never witness. I did it gladly. Amazing game.
+* “Perhaps we now understand that not everything has to have an answer” That line broke me, for some reason.
+* My favorite thing about this is the true morality of giving up your save data. There is no special ending to it. No quest reward. No exp. Nothing. You gain NOTHING one exchange for EVERYTHING. It is genuinely out if the goodness of your heart. You loose it all to help someone you don't know. Thats what I like about it.
+* Even after a year later, this always brings tears to my eyes. Such a perfect game to bring players together in such a wholesome way. The music is literally unbeatable. I can't stop crying from this game. I hope whoever had my data's help passed the ending. God bless you all, the players. NieR is not a game made this popular from the creators. No... it's the players who make this game amazing. And I love it.
+* Late to the party.  When I had previous players help me I was crying and it was all I could do to keep my stuff together. I sacrificed my save immediately and I hope I helped someone, you have my help and my love.  This game warns you, the people you help you might dislike.  It also taught us we are all family
+* Not going to lie, I cried when my helpers came for the first time, and when I replyed the game and saw that there were still people out there helping others, I cried again.
+* For me it felt like the game finally started when I deleted my save to become a helper.
+* it has been 3 years... I am still not over this game, I will never recover from the experience of it...
+* I had network features turned off so I would always try to beat square enix with no helpers. I never got past the marketing division.
+
+User Comments Analysis:
+* Users had a very strong emotional response to the ending credits, not because it was an emotional experience, but because it tied in so well to the context of the game and the struggles the player faced while playing the game
+* Generally, users were willing to altruistically delete their save file for no reward, knowing that it was purely to help someone else. This created a strong emotional response in users who made the sacrifice.
+* The social experience is asynchronous, as the other player who comes to assist the player is not actually present in the experience, but only an echo with a message and a gameplay trigger. Despite its simplicity, it is a very effective tool for evoking an emotional response and making the game memorable and critically acclaimed. 
+* It was a highly creative use for a segment of a game that most people skip or don't read. It gave weight to the ending credits and ensured players would stay to the end to gain a benefit from the experience.
+
+> Fairy Fantasy. (2017). NieR: Automata - TruE Ending E: the [E]nd of YoRHa (Deleting Save Data). Youtube.com. https://www.youtube.com/watch?v=WCmnOvidOn8&t=1044s
+
+> Square Enix & PlatinumGames. (2017). NieR: Automata [Computer Game]. Square Enix/PlatinumGames Inc. https://store.steampowered.com/app/524220/NieRAutomata/
+
+#### <ins>Journey - Story Explanation and Analysis (Max Derrat)</ins>
+
+<img align="right" src="https://user-images.githubusercontent.com/28383340/193750274-019b26c9-26b9-4b7e-9826-ea5ac945e2e7.png">
+
+Journey released in 2012 was an adventure game where the player would travel through a desert  world, explore and uncover secrets. Journey was released as a single player game, but what most players didn't know was that they could encounter other players in the world and travel together. As there was no feature for players to communicate, many players assumed that these other characters were non-player characters or guides created by the game to assist them. This lead to emergent social gameplay where two real human players would interact with each other assuming the other was a programmed part of the game. It also demonstrated that by limiting interaction, it was possible to create a social experience, even if the player assumed they were playing a single player game with a non-player character (Derrat, 2019).
+
+User Comments (Anonymised): 
+* the first time completing it i tought the other toon that sticked with me was a npc. hooked after i knew it was another person
+   * DUDE... I was exactly the same. When I got to the end of the credits and I saw people's names popped up, my mind was BLOWN.
+   * same here, just played it for the first time last night and never realized it was another player playing with me until the end. My question is how that works since you don’t meet this second character until you get to that part of the game? Does this mean if a third player was playing the game and they met me or you then we would be the second character?
+   * You can meet a new player in every section of the game, so long as they are in the same area as you are at that time. If you keep up with one another it's possible to play with the same person the entire game, if you lose contact you can play with a different person in every single area.
+* I just played Journey for the first time today, and it was a beautiful experience.  I met a traveler not soon after the first altar, I just didn't know it until they pinged me to follow them.  We started to communicate back and forth with each other, eventually giving each other the ability to fly in formation.  They were very helpful in pinging for artifacts to extend our time in flight, but the trials that awaited us made me care even more when I screwed up by accidentally getting ourselves spotted, but only he was scooped up and his scarf was torn.  I stood by him to make sure he and I would make it through, even in the bitter cold near the end, we pinged each other to keep warm and survive more of those creatures lurking around.  We eventually made it to the end, and I was thankful to have such a faithful companion alongside me.
+* When it comes to your partner, the game is very beautiful. I played this game for the first time yesterday and I had no idea I would have a companion through out my journey. While there were several places that I had gotten lost, they were patient and waited for me to find them. I noticed that their cloth has more symbols on it which lead me to believe that they were my guide through the world to show me where I needed to go. When it comes to the red cloth creatures being the messiah, I believe that the one with more symbols on their cloth are the others guide. To help them free themselves which allows the other player to help others. This game was so beautiful and I am glad I was paired with a partner that had shown me through it.
+* The companion part is the most powerful to me. To learn it was a real person made me feel bad for leaving a few people when I went away. But knowing they were real made me want to stay with them and play longer. A metaphor for reality, when people are around us they can keep us going more than when we are alone. We need each other more than anything
+* I played the majority of the game with one person till we got to the end, I wondered who he was but I considered him my friend. We supported each other by lighting each other up so we could fly and we waited on the other when one of us fell behind. I saw the credits to the end and was given the name of my companion. 
+* Jumped in to find the last scarf upgrade I was missing, fully intending to log out straight after that. Met a fellow wanderer and ended up playing though the entire game again, because I didn't want to leave them. That's Journey.
+* I kept playing and playing because I didn’t want to leave my partner alone
+
+User Comment Analysis:
+* Many players didn't even realise they were playing with other players until it was pointed out in the end credits
+* The assisting player added another dimension to the experience, deepening the player's engagement with the game
+* Most players would support each other, wait for each other and try to complete the game together. This created a social experience despite the limited communication tools available to the player.
+* There was a strong emotional response when meeting and leaving other players, whether the player themselves knew they were human or thought they were NPCs
+
+> Derrat, M. (2019). Journey - Story Explanation and Analysis. Youtube.com. https://www.youtube.com/watch?v=8DsK3eTrMGM
+
+> Thatgamecompany & Annapurna Interactive. (2012). Journey [Video Game]. Thatgamecompany/Annapurna Interactive. https://store.steampowered.com/app/638230/Journey/
 
 ## <ins>Prototype Iteration [Week 9]</ins>
 
