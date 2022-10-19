@@ -241,16 +241,6 @@ Specific RRM that StS introduced:
 
 > Giovanetti, A. & Yano, C. (2019). Slay the Spire [Computer Game]. Mega Crit Games. https://store.steampowered.com/app/646570/Slay_the_Spire/
 
-
-### <ins>Case Studies</ins>
-
-#### <ins>Darkest Dungeon</ins>
-#### <ins>Dragon's Dogma</ins>
-#### <ins>Hades</ins>
-
-
-### <ins>Contextual Inquiry</ins>
-
 ## <ins>Requirement Plan [Week 7]</ins>
 
 Brief outline and plan that defines the core requirements of the project.
@@ -393,6 +383,7 @@ User Comment Analysis:
 > Brown, M. (2013). Roguelikes, Persistency, and Progression. GMTK, Youtube.com. https://www.youtube.com/watch?v=G9FB5R4wVno
 
 #### <ins>How Game Designers Solved These 11 Problems (GMTK)</ins>
+
 Game Maker's Toolkit is a video game analysis and synthesis YouTube channel that investigates a wide range of concepts in regard to video games. In this particular episode, GMTK looks at problems within games and how they were overcome using iteration and prototyping.
 
 Takeaways:
@@ -436,17 +427,19 @@ User Comment Analysis:
 * Don't be afraid to pivot. Sometimes the solution sits beyond the parameters set by the problem.
 * Let players and users identify the problems, then use that data to create a solution. Filter player feedback effectively.
 
+> Brown, M. (2022). How Game Designers Solved These 11 Problems. GMTK, Youtube.com. https://www.youtube.com/watch?v=rJZyPdYIbZI
+
 ## <ins>Initial Design Solution and Low Fidelity Prototyping [Week 8]</ins>
 
 Initially, the RRM taxonomy studies will influence the direction of the design solution. Looking at games like Vampire Survivors, Hades, Risk of Rain, Rogue and Monster Train will provide insight into systems and opportunities to develop a new and novel idea.
 
 ![design_thoughts_week8](https://user-images.githubusercontent.com/28383340/196349455-4b2c208d-def8-42c3-9631-da5069426982.jpg)
-<div align="center"><i> Initial Design Thoughts </i></div>
+<div align="center"><i> Initial Design Thoughts </i></div><br>
 
 A mechanism that many modal roguelikes use is a node graph map to traverse the overworld. This is modification of the connections between rooms found in Rogue (1980) which preserves the random reward mechanisms by providing discrete and restricted movement to a limited number of linked nodes. This concept could be applied to the 'mobile' aspect of the course as travel between various nodes. There is however a question of how this can address the 'social' aspect of the course.
 
 ![initial_design_solution_week8](https://user-images.githubusercontent.com/28383340/196352136-eae52a50-d742-4485-8e5c-ed1d4904429a.jpg)
-<div align="center"><i> Initial Design Solution </i></div>
+<div align="center"><i> Initial Design Solution </i></div><br>
 
 ## <ins>Initial Design Solution User Evaluation [Week 8]</ins>
 
@@ -455,7 +448,7 @@ A mechanism that many modal roguelikes use is a node graph map to traverse the o
 The reaction from tutors was mixed regarding the design solution. Some were not impressed while others suggested there was room for pivot regarding the idea. The challenge is targeting both social and mobile aspects of the course with a new and novel idea that can be feasibly implemented into BrightStar: Last Stand. Perhaps the dark pattern and addiction angle is not suited to the course's requirements.
 
 ![tutor_feedback_week8](https://user-images.githubusercontent.com/28383340/196350577-96b2e6b7-24c6-416b-8bbc-9326fda5809a.jpg)
-<div align="center"><i>Feedback Notes from Week 8 Stand-up Meeting</i></div>
+<div align="center"><i>Feedback Notes from Week 8 Stand-up Meeting</i></div><br>
 
 Tutor Feedback (Anonymised):
 * Assuming Streamers will stream the game and have an effect on users or players is too much of a stretch and too many steps to justify 'social' interaction or the requirements of the social aspect of the course
@@ -468,7 +461,22 @@ Tutor Feedback (Anonymised):
 An initial low fidelity prototype was drawn up and put to users for feedback and assessment. The idea was to integrate a polar node map into BrightStar: Last Stand with some rule modifications to the way the game was played.
 
 ![discreteCardBasedSolution_week8](https://user-images.githubusercontent.com/28383340/196356788-90e84e54-88a4-4897-ab4b-c8604dc12075.jpg)
-<div align="center"><i>Feedback Notes from Week 8 Stand-up Meeting</i></div>
+<div align="center"><i>Discrete Card Based Solution</i></div><br>
+
+User Feedback (Anonymised):
+* Additional prototyping should be undertaken to test the validity of the idea. A user actually needs to play it to make an estimation of the effectiveness of its engagement.
+* The low fidelity prototype is very good at demonstrating the idea and its flow.
+
+According to the feedback, additional prototyping was undertaken to ideate on the design solution and expand on the concept.
+
+![node_maps_week8](https://user-images.githubusercontent.com/28383340/196572425-c5660cc4-d12e-4e01-9396-d4cd6df0af73.jpg)
+<div align="center"><i>Node Map Ideation</i></div><br>
+
+![node_maps_suppmental_week8](https://user-images.githubusercontent.com/28383340/196572768-4614e074-1176-4ab2-b107-bcbf1e0e2708.jpg)
+<div align="center"><i>Node Map Ideation Supplemental</i></div><br>
+
+User Feedback (Anonymised):
+
 
 ## <ins>Pivot Research & Contextual Analysis [Week 9]</ins>
 
@@ -540,18 +548,17 @@ User Comment Analysis:
 
 > Thatgamecompany & Annapurna Interactive. (2012). Journey [Video Game]. Thatgamecompany/Annapurna Interactive. https://store.steampowered.com/app/638230/Journey/
 
-## <ins>Prototype Iteration [Week 9]</ins>
+## <ins>Prototype Pivot [Week 9]</ins>
 
-![design_solution_week9](https://user-images.githubusercontent.com/28383340/196349085-9ad7ea30-fd5d-4bb5-adb5-6190be9153f3.jpg)
-<div align="center"><i> Design Solution Pivot Week 9</i></div> 
+Based on feedback from users and tutors, a pivot was engaged to change the trajectory of the project and more closely align it with the course requirements of 'social' and 'mobile'. Additional thought went into key requirements and these analysis was summarised below.
 
-### Responding to Requirement Criteria
+### Responding to Requirement Criteria: Design Solution Conception
 
 Roguelikes are built upon random reward mechanisms and procedural generation within the context of a 'run', which is a unique and independent play through of the game. Within 'runs', meta progression such as unlocks and achievements can be obtained to provide advancement within 'runs' and add to replayability of the game. Integrating meta progression into 'hyper' progression, in which the meta progression is shared with other players in a 'hyper' modality, a single player experience can become socially interactive, coordinated, aware and collaborative in an asynchronous mode. Coupled with a virtual modal map, location awareness and specificity can contribute to a gameplay experience that is both private and public asynchronously, with transient 'runs' that at the lowest level that are context specific and independent, while expanding out into context diversity and awareness at the meta and hyper levels. These novel and unique features further contribute to player engagement and experience, while expanding the dimensionality of random reward mechanisms within video games.
 
 ### Linking to Criteria
 
-The pivoted design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Darkest Dungeon, and platform mobility , inspired by Slay the Spire and FTL. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
+The pivoted design solution will consider asynchronous player interaction, inspired primarily by NieR Automata and Journey, and platform mobility , inspired by Slay the Spire and FTL. The idea of the roguelike is that should the player fail to reach the goal, everything acquired during the run is lost, including currency, meta currency and progression. Thus, players reaching the end of the run should be offered a difficult choice, namely returning to the main menu with what they acquired, or foregoing that reward in altruism to help another player complete their run. As we do not want to implement multiplayer, the helping players data (of their run) is copied and applied to an NPC, which helps another player asynchronously. This creates a social interaction between two players that addresses:
 * Awareness: The helped player is aware that other players are playing and thus, is aware they were helped by another player who sacrificed their run to help someone else. This encourages the player into 'pay it forward' behaviour when they get deeper into the game.
 * Collaboration: More experienced and advanced players will sacrifice their runs to help newer players, thus creating a cycle of collaboration and mutual assistance towards a common goal (fully completing the game).
 * Articulation work: Players, over successive runs, become aware of how to maximise runs and achieve high scores and achievements. At some point, they will require assistance from other players, thus the 'run sacrifice' becomes part of the articulation toward the final goal.
@@ -568,9 +575,17 @@ In terms of the mobile aspects of the project. Video games are delivered on a va
 * Transient: Each run is transient as an assisting player assists only once, thus making the run unique.
 * Public/Private: Players will be able to enjoy the game privately, but engage with public systems/features if they wish.
 
+A low fidelity prototype was sketched out to capture the basic premise of the new design solution. The basic idea draws on the NieR Automata endgame section where the player fights against the credits and from Journey, where players can hot drop into other player's worlds without their knowledge. The premise of BS:LS asynchronous interaction system is an opt in asynchronous mechanism that allows players to interact with other players without the use of synchronous multiplayer functionality.
+
+![design_solution_week9](https://user-images.githubusercontent.com/28383340/196349085-9ad7ea30-fd5d-4bb5-adb5-6190be9153f3.jpg)
+<div align="center"><i> Design Solution Pivot Week 9</i></div><br>
+
 ## <ins>Pivoted Prototype Evaluation and Critique [Week 9]</ins>
 
+The basic design solution developed during this week was put to user focus group and was then iterated upon in sub-phases, while gathering additional feedback for each phase of the sub-iteration.
+
 ### <ins>Iteration 1: Prosocial Behaviour to Mitigate Addiction through Asynchronous Multiplayer</ins>
+
 The basic concept is that upon death a player needs to make a choice, which influences whether they get to keep meta resources gathered within a run. This choice is purely altruistic, but has additional implications further into the game. This was put to a panel of players and game developers for feedback.
 
 #### <ins>Sub-Iteration 1:</ins>
@@ -609,7 +624,7 @@ Only way to earn meta currency or achievements is to finish runs.
 * Don't keep rewards or achievements
 * Become NPC in someone else's run
 
-Feedback:
+Feedback (Anonymised):
 * Still, personally not too keen on the last stand idea. Seems like if the player is potentially reaching a butthole-clenching moment in combat, interrupting the flow of the game with a popup is not a good idea. Let the player die if they're going to die. If the goal is to add the meta-social element then the player could spend some form of meta currency to call in an NPC ship for support when they need it, or have it as a once-per-run option. Could also be cool to see the occasional wreck of other players who have died in certain areas.
 
 #### <ins>Sub-iteration 3: </ins>
@@ -634,14 +649,37 @@ Concept:
 Secret Attribute:
 * There is a secret hidden attribute in the game that increases last stand chance based on the amount of times a player has sacrificed their run to help another. Basically a reward for altruism that isn't explicitly mentioned to players.
 
-Feedback:
+Feedback (Anonymised):
 * Would this mean you're not actually an NPC and now you're playing multiplayer coop, or... you're just told by a screen that you helped someone else's run?
    * I don't really want to deal with multiplayer for the initial release, so it would be the latter. But the former is a complete possibility in the future setting it up that way. Actually that would be really cool to sacrifice your game and actually help someone else.
       * Would it? I don't see it at all.
 * If you want multiplayer, common wisdom is that you have to add it at the beginning, adding it later is a nightmare. And sacraficing your run for a screen that tells you that you helped someone else is pretty lame. If given that option I'd expect to be able to do something after choosing it.
 
-## <ins>Final Prototype Iteration [Week 10]</ins>
+## <ins>Finalised Prototype Iteration [Week 10]</ins>
+
+The final design solution was put to tutors for feedback in Week 10 before commencing into the implementation phase.
+
+![tutor_feedback_week10](https://user-images.githubusercontent.com/28383340/196574501-02aa5765-6fe5-4151-8840-cb46c70bb1a9.jpg)
+<div align="center"><i>Feedback from Week 10 Stand-Up</i></div><br>
+
+Tutor Feedback (Anonymised):
+* I need to use social and mobile theory to 'target a specific goal'.
+* Increasing user engagement is too vague for a goal.
+* The iteration process needs to be visible.
+* I will need a statement of IP somewhere in the documentation.
 
 ## <ins>Final Prototype Evaluation [Week 11]</ins>
 
 ## <ins>Presentation [Week 12]</ins>
+
+## <ins>Statement of Intellectual Property[Week 12]</ins>
+
+© Ikari Dojo Pty. Ltd. 2022
+
+Except as permitted by the copyright law applicable to you, you may not reproduce or communicate any of the content on this wiki and project, including files downloadable from this wiki and project, without the permission of the copyright owner or agents.
+
+The Australian Copyright Act allows certain uses of content from the internet without the copyright owner’s permission. This includes uses by educational institutions and by Commonwealth and State governments, provided fair compensation is paid. For more information, see [www.copyright.com.au](http://www.copyright.com.au/) and [www.copyright.org.au](http://www.copyright.org.au/).
+
+The owners of copyright in the content on this website may receive compensation for the use of their content by educational institutions and governments, including from licensing schemes managed by Copyright Agency.
+
+We may change these terms of use from time to time. Check before re-using any content from this wiki and project.
