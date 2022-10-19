@@ -706,7 +706,28 @@ Feedback Analysis:
 
 ### <ins>Final Prototype Mechanics and Features</ins>
 
+Based on feedback, evaluation and analysis, a final prototype design solution has been created. It incorporates the core original concept, while using the feedback to optimise and streamline the user experience.
 
+#### <ins>Asynchronous Cross-Platform Prosocial Interaction System</ins>
+
+The prototype will simulate the system concept in a discrete sped up version of the game. Any meta-social systems will be simulated.
+
+System Flow:
+* Player starts the game poorly equipped and assaulted on all sides from enemies
+* Defeating enemies allows players to upgrade ship
+* Defeating bosses allows players to add more equipment to ship
+* Destroyed players leave behind 'wrecks' that can be salvaged by players. Additionally, these wrecks are placed at the (X,Y) coordinates where the player was defeated. This is also an opt-in system, giving players the choice of whether they want help or not, and whether they want to make their run easier by salvaging wrecks. These wrecks contain:
+   * The name of the destroyed player
+   * A single piece of equipment that player had on their ship 
+* Salvaging any wreck marks a player as an assistance target. This means that another player who sacrificed their run will jump in and assist the player asynchronously if the player's health drops below 50%. There are other additional effects that happen when the other player jumps in including:
+   * A motivational message from the other player is displayed for the player to see who is helping them and to promote prosocial behaviour in the player being helped.
+   * Assistance can only happen once per run. If the assisting player's ship is destroyed, another one will not spawn. This will promote the prosocial behaviour of assisting the assisting player, promoting cohesion and support behaviour.
+* If a player is defeated without destroying the final boss, they lose all progression and meta-currency for that run
+* Simulation: Upon victory, a player can choose to return to main menu and keep their meta-progression, or sacrifice their run to help another player. 
+   * Returning to main menu saves meta-progression and currency, which a player can spend on upgrades
+   * Sacrificing the run returns player to main menu with a thank you message
+
+Additionally, this system is cross-platform. As the player data is simply saved and converted into an Non-Player Character ship, data from any platform build can be converted, saved and pushed to the spawn list. This addresses the 'mobility' aspect of the course, allowing players to use different platforms and play in different contexts, while asynchronously interacting with other players through a single player experience.
 
 ## <ins>Final Prototype Evaluation [Week 11]</ins>
 
