@@ -2,23 +2,24 @@
 
 # WEEK8：
 During Week8, I mainly found some existing AR and VR games online and analyzed their strengths and weaknesses.
-adv： Unique gameplay: Use different interaction modes to capture Pokémon
 
-dis：
-The introductory interface is straightforward. You won't find any progressive hints telling the user these key actions.
+Pokemon Go
+adv： 1. Unique gameplay
+      2. Use different interaction modes to capture Pokémon
 
-Give Pokémon to the professor to evolve Pokémon
-How specific items are used in the game, such as Razz Berries
-How to tap on a nearby Pokémon to see details of the species
+dis：1. The introductory interface is straightforward. You won't find any progressive hints telling the user these key actions.
 
-It is easy to distract users on the road and cause traffic accidents or accidents.
+     2. Give Pokémon to the professor to evolve Pokémon. How specific items are used in the game, such as Razz Berries? How to tap on a nearby Pokémon to see details of the species?
+
+     3. It is easy to distract users on the road and cause traffic accidents or accidents.
 
 DC: Batman Bat-Tech Edition
-It is a breakout-type game. The game map is projected into the real world through the phone camera and can be equipped. Players can also decorate themselves according to the front camera.
+     1. It is a breakout-type game. The game map is projected into the real world through the phone camera and can be equipped. 
+     2. Players can also decorate themselves according to the front camera.
 
 dis：
-The game mode is too single so players will not play for a long time.
-The graphics are too simple and not attractive enough for players
+     1. The game mode is too single so players will not play for a long time.
+     2. The graphics are too simple and not attractive enough for players
 
 interview: 
 the interviewee said they want to have more interaction with virtual pets or avatars in the game, and they also want to add some social methods into the game, so that they can easily and conveniently team up and communicate with each other. And interviewee wants to add some skill trees, a battle system, and rank, and show some beautiful equipment in the system. 
