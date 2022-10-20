@@ -18,11 +18,15 @@ During Week8, I mainly found some existing AR and VR games online and analyzed t
 
 Pokemon Go
 
-adv： 1. Unique gameplay
+adv：
+ 
+     1. Unique gameplay
 
-      2. Use different interaction modes to capture Pokémon
+     2. Use different interaction modes to capture Pokémon
 
-dis：1. The introductory interface is straightforward. You won't find any progressive hints telling the user these key actions.
+dis：
+
+     1. The introductory interface is straightforward. You won't find any progressive hints telling the user these key actions.
 
      2. Give Pokémon to the professor to evolve Pokémon. How specific items are used in the game, such as Razz Berries? How to tap on a nearby Pokémon to see details of the species?
 
@@ -30,11 +34,14 @@ dis：1. The introductory interface is straightforward. You won't find any progr
 
 DC: Batman Bat-Tech Edition
 
-adv: 1. It is a breakout-type game. The game map is projected into the real world through the phone camera and can be equipped. 
+adv: 
+
+     1. It is a breakout-type game. The game map is projected into the real world through the phone camera and can be equipped. 
 
      2. Players can also decorate themselves according to the front camera.
 
 dis：
+
      1. The game mode is too single so players will not play for a long time.
 
      2. The graphics are too simple and not attractive enough for players
@@ -49,9 +56,11 @@ Users can find virtual pets by looking in some regions of the park and can captu
 
 
 ![微信图片_20221020211915](https://user-images.githubusercontent.com/113446101/196935021-e630ee6d-0214-4c77-b665-4e62f8b1c87e.jpg)
+
                                                            Low-fidelity prototype
 
 ![微信图片_20221020211923](https://user-images.githubusercontent.com/113446101/196935041-9b96844f-4750-4c62-85f2-584e8cfe2e6c.jpg)
+
                                                            Low-fidelity prototype
 
 
@@ -93,3 +102,5 @@ Tutors' feedback:
 ## Week11
 Based on the feedback given by the tutor in the week10 standup, I retooled the game pattern. The main purpose is to motivate the players to change the existing game so that they can go out and play sports. So I created a new mode where users can earn points to get props to unlock the next stage of the game, and getting points requires users to go out and play against each other. The game is mainly played through AR mini-games, and each mini-game can be played through the front camera to identify the user's movement status. This can change the way players play, but also allows them to go out and exercise.
 ![image](https://user-images.githubusercontent.com/113446101/196947240-c60c1a40-d067-46bf-a3dd-d31ed5b89b8a.png) ![image](https://user-images.githubusercontent.com/113446101/196947282-a1564618-dc68-4418-a605-779e4a67893e.png)
+
+                                                           Final version high-fidelity prototype
