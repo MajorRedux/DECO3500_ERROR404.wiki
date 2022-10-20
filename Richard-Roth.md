@@ -6,15 +6,11 @@ Specifications: 60 second oral pitch (Max 180 words)
 
 Problem:
 
-Multiplayer games are extremely difficult to implement for small independent games development studios because they require complex net code, additional overheads and expensive expertise. 
+Multiplayer games are extremely difficult to implement for small independent games development studios because they require complex net code, additional overheads and expensive expertise. Additionally, with the ever expanding selection of platforms, the ability to maintain mobility across multiple platforms is almost impossible for small teams. This makes social interaction mechanics, a high driver in digital entertainment engagement and experience, an unbreakable barrier for small developers.
 
 Solution:
 
-
-
-## <ins>**Kickstarter Video**</ins>
-
-Specifications: 3 minutes
+An asynchronous cross-platform prosocial interaction system can create meaningful social interaction between players without net coding, servers or complex game design paradigms. In BS:LS, wrecks of destroyed players appear in other player's games and are interactable. This also triggers another mechanism which allows copies of other player's data to assist players in their own games. These mechanics however come at a cost of sacrificing a 'run', promoting pure altruistic prosocial behaviour and integrating asynchronous social interaction while promoting platform mobility and cross play. 
 
 ## <ins>**Website**</ins>
 
@@ -73,6 +69,8 @@ Business cards used to promote the project.
 # <ins>**Prototype**</ins>
 
 # <ins>**Summary**</ins>
+
+
 
 ## <ins>Domain</ins>
 
@@ -731,7 +729,46 @@ Additionally, this system is cross-platform. As the player data is simply saved 
 
 ## <ins>Final Prototype Evaluation [Week 11]</ins>
 
+During this week the final version of the prototype was implemented.
+
+### <ins>Finalised System</ins>
+
+Players who have been destroyed leave behind a wreck of their ship. Another player may salvage this wreck and select one of the items the other player had installed on their ship. This creates an asynchronous social interaction where players can interact with each other at different times. This salvage operation increases a player's power and also makes them an assistance target. This system is opt-in, so if a player does not want to engage with the system, they can just ignore the wrecks. 
+
+<img align="center" src="https://user-images.githubusercontent.com/28383340/196953863-c381789d-fda6-4df6-a636-4c72dfdfa347.gif">
+<div align="center"><i>Salvageable Wrecks a Player can interact with</i></div><br>
+
+If a player chooses to salvage a wreck, they have indicated that they would also like assistance if the game becomes too difficult. After picking up a salvage, a trigger is activated that will spawn a copy of another player's ship to come and aid the player in battle. This promotes prosocial interaction and encourages the player to make the same prosocial decision in future runs.
+
+<img align="center" src="https://user-images.githubusercontent.com/28383340/196955681-7bac78f5-fb7a-4daf-8127-181a1e3ec301.gif">
+<div align="center"><i>The Battle Buddy who will come to assist the Player</i></div><br>
+
+Upon successful completion of a run, a player is prompted with a choice. They can return to the main menu with their meta progression and unlock new powers, abilities and equipment, or they can choose to sacrifice any progression in order to help another player by copying their data and spawning a ship in another player's game. This creates further asynchronous interaction and allows new player's to receive assistance for more experienced players who are no longer interested in meta progression. This is a purely altruistic action with no rewards. 
+
+<img align="center" src="https://user-images.githubusercontent.com/28383340/196956441-f01b5b01-10fe-4245-b137-ec8497b19d73.gif">
+<div align="center"><i>Assisting another Player means sacrificing meta progression</i></div><br>
+
+### <ins>High fidelity prototype evaluation and assessment</ins>
+
+The final prototype was presented to a group of users and developers for feedback and evaluation. 
+
+User Feedback (Anonymised):
+* The entire system seems to be pointless. What is the purpose of the wrecks and the sacrificing meta progression to help others?
+* Neat, so it's kinda like Nier Automata's ending E where players can sacrifice progress to aid others? I thought it worked there pretty well, but I'm not so sure for making it an option on every successful run. Plus, it doesn't seem that fun to do (assuming a run's progress goes towards unlocks) with a roguelite game like yours. At least it's a way for the pro/already 100% gamers to give back to the community in a neat way.
+   * Yeah, that was the inspiration. It's still in the ideation/concept phase and I plan to iterate on it -> make it more unique/novel. Still thinking about what other possibilities there are. Thanks for the feedback.
+* I'll be honest with you bro I think it's a bad feature that doesn't fit the tone of the game, it feels like something an AAA ideaguy would come up with to impress investors
+   * I really enjoyed NieR Automata's ending and thought I could integrate it, but I'm not 100% if it would work.
+       * Well I feel like it would alienate a good chunk of the core playerbase, that said you can always keep that idea for your next game and really build everything around it from the grounds up. But yeah you should take more feedback
+* Copying a system from a game with a philosophical message made sense in Nier Automata. Your game is a space laser zapper. The system doesn't fit the tone of your game.
+
+User Feedback Analysis:
+* Altruism can be a difficult concept for some people to grasp. Perhaps being helped by other players may guide people to more prosocial behaviour, but it could also lead to alienating players who are not interested in that ideology.
+* Users could clearly see the inspiration from NieR Automata and knew exactly what my intentions and ideas were. Clearly some users fully understood my concept and why the mechanics were designed in such a manner.
+* There could be a tonal clash between the system in the game. I'm reminded of FTL: Faster than Light with the writer coming on much later in the project. In FTL, the philosophical questions and actions of a player are almost completely ignored to optimise gameplay and runs. They are a neat addition, but they were tacked on later in development. Perhaps a concept like this needs to be built around as a core gameplay mechanic. Maybe something that can be explored for a future game.
+
 ## <ins>Presentation [Week 12]</ins>
+
+By week 12 development and implementation were largely complete and the prototype was in a playable/demonstrable state. During this time the brochure, poster and other marketing material were developed to support the presentation and the final assessment submission. Final touches were applied to the documentation, wiki and repo.
 
 ## <ins>Statement of Intellectual Property[Week 12]</ins>
 
