@@ -3,6 +3,7 @@
 
 
 ## Poster:
+![3500Poster](https://user-images.githubusercontent.com/113295679/196833960-523205ee-3091-433d-8985-ae8ab4a6f2a6.png)
 
 
 ## Process
@@ -50,10 +51,22 @@ Feedback:
 Based on last week's standup feedback, I made some changes:
 1. In order to let the target audience accept the outcomes in a reasonable way, I decide to remove the rating function since the rating function may cause a different user experience after the user receive the rate point. Therefore, I decide to remove this function and implement a new function on the voice detect page. This new function can let the user share their voice record to the communication channel with the public, the length of voice record can be selected by the user with signed or anonymous.
 
+![Before](https://user-images.githubusercontent.com/113295679/196834129-e53b5ba3-fbb3-4eb0-9742-b4f0c9afd8f1.png)
+
+![After](https://user-images.githubusercontent.com/113295679/196834143-2db319bc-550f-443b-8a21-8bafd1f55413.png)
+
+
+
 2. The final concept of social tech is a new function that I mentioned above which allows user to share their voice record with other users at the communication channel. The record will not only contain the user's in-game voice but also include the whole conversation with other team members in-game. Therefore, the user can share with other people if the user thought there are some interesting conversations with teammates.
+
+![Share](https://user-images.githubusercontent.com/113295679/196834279-5b4759b4-9ade-4134-91ec-3878e7529895.png)
+
 
 3. The motivation for the target audience is this application can help user record their in-game voice communication and give the user an opportunity to review their voice communication. In this circumstance, the user can find out where or whose word is the trigger that let the user angry or laugh. Besides, sharing the audio record with other people could be an interesting thing since the user can hear different kinds of in-game voice communication and write their comments in some interesting notes. Even though some users do not interest in the voice detection function, after experiencing the communication channel and hearing some other voice, these people will be attracted by the voice detection function.
  
+![Communication](https://user-images.githubusercontent.com/113295679/196834346-3d91d9cf-7241-40a8-88ec-9dfd92b009bd.png)
+
+
 ## Summary
 The subdomain under the group super domain is how to use in-game voice detection to help bad-temper better monitor and control their temper. After a few rounds of iteration based on the feedback from tutors, the final concept is designing an application that contains two main sections. One section is the communication section, under this section users can post their thoughts and share individual detected records with other users. Another section is in-game voice detection, under this section users can record their in-game voice communication on mobile devices and the system will detect user's voice contains curse words. In-game voice communication is different from real-world communication because sometimes team members will speak some curse words to encourage each other, but this application system also will recognise these words and pick them up as the detected record. Users can post these records on the communication channel with their comments. Such as this voice record help me record what I said when I was in a competitive video game and I even did not notice I said it like this. 
 The social way of my design concept is the connection between the communication channel and the voice detection function. Specifically, the user can share their detected voice record to the communication channel with other users and get feedback from them. Besides, some users may not be interested in the voice detection function so they will not use this application. But in the communication channel, these users who are not willing to use the voice detection function can hear other voice record notes posted by the user. The note with voice record will be a new advertising method that attracts the user to experience the voice detection function.
