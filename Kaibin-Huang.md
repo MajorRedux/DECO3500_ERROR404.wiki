@@ -1,4 +1,7 @@
+# Hi-Fi Prototype
 [prototype](https://modao.cc/app/W1U5ekbkrb5cq4YQbzurQn )
+
+# Poster
 
 # WEEK8：
 During Week8, I mainly found some existing AR and VR games online and analyzed their strengths and weaknesses.
