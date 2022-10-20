@@ -17,7 +17,9 @@ I have designed cell phone software. This software uses AR technology, through c
 During Week8, I mainly found some existing AR and VR games online and analyzed their strengths and weaknesses.
 
 Pokemon Go
+
 adv： 1. Unique gameplay
+
       2. Use different interaction modes to capture Pokémon
 
 dis：1. The introductory interface is straightforward. You won't find any progressive hints telling the user these key actions.
@@ -27,11 +29,14 @@ dis：1. The introductory interface is straightforward. You won't find any progr
      3. It is easy to distract users on the road and cause traffic accidents or accidents.
 
 DC: Batman Bat-Tech Edition
-     1. It is a breakout-type game. The game map is projected into the real world through the phone camera and can be equipped. 
+
+adv: 1. It is a breakout-type game. The game map is projected into the real world through the phone camera and can be equipped. 
+
      2. Players can also decorate themselves according to the front camera.
 
 dis：
      1. The game mode is too single so players will not play for a long time.
+
      2. The graphics are too simple and not attractive enough for players
 
 interview: 
