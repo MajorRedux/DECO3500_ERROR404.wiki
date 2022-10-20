@@ -128,37 +128,36 @@ During the design, development and evaluation processes, the methodology evolved
 
 1. **Research and Contextual Analysis:** [Week 7]
    1. Historical taxonomy study into RRMs in Roguelikes.
-   2. Ethnographic study into the roguelike community.
-   3. Case studies of specific roguelikes which will inform the design of new RRM systems addressing social and mobile computing.
 2. **Design and Requirement Plan:** [Week 7]
    1. Write a brief requirement plan to understand key deliverables.
    2. Write a design plan that incorporates findings from research and analysis and outlines project system designs.
-3. **Design and Early Prototyping:** [Week 8]
+3. **Additional Research and Contextual Analysis [Week 8]
+   1. Ethnographic Research
+4. **Initial Design Solution and Low Fidelity Prototyping:** [Week 8]
    1. Sketches and diagrams of integrated social and mobile RRMs.
    2. Wireframes and interaction diagrams of systems.
-4. **Critique and Initial Evaluation:** [Week 8]
-   1. Present systems to users for feedback.
-   2. Critique summary and analysis.
-5. **Prototype Iteration and Evaluation:** [Week 9]
-   1. Convert designs into interactable paper prototypes.
-   2. Create interview process
-6. **Advanced Prototype Evaluation and Critique:** [Week 9]
-   1. Present paper prototypes to users for feedback.
-   2. Critique summary and analysis.
-7. **Final Prototype Iteration:** [Week 10]
-   1. Convert paper prototypes into digital prototype
-   2. Integrate into game
-   3. Internal testing
-8. **Final Prototype Evaluation:** [Week 11]
-   1. Present digital prototype to users
-   2. Gather and summarise feedback
-   3. Final analysis of prototype and systems
-9. **Presentation:** [Week 12]
+5. **Initial Design Solution User Evaluation:** [Week 8]
+   1. Tutor Feedback
+   2. User Feedback
+   3. Supplemental Material
+6. **Pivot Research and Contextual Analysis** [Week 9]
+   1. Case Studies
+7. **Prototype Pivot:** [Week 9]
+   1. Responding to Requirement Criteria
+   2. Linking to Criteria
+8. **Pivoted Prototype Evaluation and Critique:** [Week 9]
+   1. Iteration 1 and sub-iterations
+9. **Final Prototype Iteration:** [Week 10]
+   1. Stand-Up Feedback
+   2. Final Prototype Mechanics and Features
+10. **Final Prototype Evaluation:** [Week 11]
+   1. Finalised systems
+   2. high Fidelity Prototype Evaluation and Assessment
+11. **Presentation:** [Week 12]
    1. Create advertising material
-   2. Create kickstarter video
-   3. Setup website
-   4. Upload demo
-   5. Final changes to documentation
+   2. Setup website
+   3. Upload demo
+   4. Final changes to documentation
 
 # <ins>**Process**</ins>
 
