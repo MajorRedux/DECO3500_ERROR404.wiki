@@ -2,6 +2,7 @@
 [prototype](https://modao.cc/app/W1U5ekbkrb5cq4YQbzurQn )
 
 # Poster
+![poster (1)_00](https://user-images.githubusercontent.com/113446101/196834998-11028d31-56f6-4844-9522-77f2d307347b.jpg)
 
 # WEEK8：
 During Week8, I mainly found some existing AR and VR games online and analyzed their strengths and weaknesses.
