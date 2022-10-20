@@ -1,4 +1,6 @@
 # Poster
+[Poster.pdf](https://github.com/MajorRedux/DECO3500_ERROR404/files/9833571/Poster.pdf)
+
 ![poster](https://user-images.githubusercontent.com/113967556/197012115-3a9c08db-49cc-43b6-9e70-c4aa2c372cb9.jpg)
 # Hi-Fi Prototype
 [prototype](https://rp.mockplus.cn/run/j7LEfhp8ZIkG/w-_T4DocT?cps=expand&rps=expand&nav=0&ha=0&la=0&dt=iphoneX&out=0&rt=1): Click here to check the prototype.
