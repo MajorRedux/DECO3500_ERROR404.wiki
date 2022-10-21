@@ -55,7 +55,7 @@ __Reflection:__
 3. The live streaming function is really irrelevant to the main design. Instead of the live streaming function, the design focuses on recommending friends. So I decided to remove the live streaming feature.
 
 <figure class="third">
-    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true">
-    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true">
-    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true", width="300">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true", width="300">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true", width="300">
 </figure>
