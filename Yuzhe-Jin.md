@@ -34,7 +34,6 @@ I did a follow-up interview with the players who thought it was' not convenient 
 Following the planned design, I hand-drew a lo-fi prototype of the first edition and showed it to tutor and 20 players. 
 ![low fidelity prototype](https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/low%20fidelity%20prototype%20.jpg?raw=true)
 <div align="center"><i>low fidelity prototype</i></div>
-
 **Some of the valuable feedback is: **
 Feedback from my Tutor: 
 1. The concept of mobile is not well represented. 
