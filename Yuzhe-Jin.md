@@ -83,6 +83,7 @@ The live streaming function was removed, and group chats and personal recommenda
 And completed in the personal recommendation interface according to the location of the recommendation system. You can find friends who are close to you and who like you, depending on where you are.
 
 I showed the prototype to tutor and 20 players. 
+
 __Feedback from my Tutor:__    
 1. Users still need to be attractive enough to communicate with others, and the problem of social fear and reluctance to communicate with others has not been solved. 
 
