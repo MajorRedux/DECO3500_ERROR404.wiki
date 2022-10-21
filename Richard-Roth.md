@@ -80,7 +80,7 @@ The asynchronous prosocial interaction system can be accessed from the BrightSta
 
 # <ins>**Summary**</ins>
 
-
+The Error 404 group chose to pursue the domain of digital entertainment experience and engagement, focusing on various subdomains within this space. The author chose to explore the subdomain of random reward mechanisms in the specific subgenre of video games called roguelikes. Initially, the project was trying to link random reward mechanisms to social and mobile theories and concepts, starting with a taxonomic study in historical roguelikes. This research was used to inform an initial design solution involving node graphs on a polar coordinate system, but this solution was poorly received by tutoring staff. In the further exploration of the space, a decision was made in week 9 to pivot the project closer to the concepts of mobile and social computing. Through an ideation process with a group of users and developers, a new design solution was developed and assessed. This new solution involved asynchronous social interaction over multiple platforms, addressing the social concepts of the course through activity tracing, collaboration and asynchronous interaction. The mobile aspect of the course was addressed through cross platform mobility, allowing the game system to be seamlessly used across multiple platforms without the need of complex network infrastructure or programming. The final high fidelity prototype was implemented and presented to users and developers for feedback with mixed results. Although the concept was praised as an effective social interaction mechanism, feedback suggested that it did not fit the tone of the game and should not be included in the gameplay loop. The final prototype was presented to tutoring staff during the presentation with marketing and promotional material and was well received. In regards to future development, the author believes that the concept may not be suitable for implementation into BrightStar: Last Stand, but may have merit if it was used as a foundational game system in a new game.
 
 ## <ins>Domain</ins>
 
@@ -778,6 +778,16 @@ User Feedback Analysis:
 ## <ins>Presentation [Week 12]</ins>
 
 By week 12 development and implementation were largely complete and the prototype was in a playable/demonstrable state. During this time the brochure, poster and other marketing material were developed to support the presentation and the final assessment submission. Final touches were applied to the documentation, wiki and repo.
+
+## <ins>Future Outcomes [Week 13]</ins>
+
+What made the sacrifice in NieR Automata Ending E so poignant and effective was that the sacrifice of save data meant something to the player. Deleting between 80-120 hours of gameplay in a save file, especially for players who had not completed all the content was a significant choice. This was further exacerbated by all the emotional storylines and concepts that the player had encountered during their playthrough of the game. It worked because it was a core concept, a culmination of a player's journey and a mechanic that had been planned from the beginning. 
+
+BrightStar Last Stand is not that kind of game, nor could it ever be. NieR Automata had a budget of several million. Despite being a low budget triple A game, it had significant capital. BS:LS is a one man army independent game project and the game systems should be scoped within that restriction. Although the asynchronous multiplayer concept is a neat idea, it detracts from the fundamental design philosophy of the game, pulling it into two different directions. This is not good for an independent game that needs a tight focus and vision. 
+
+I believe the system concept has promise, but it would need a game to be built around it. Coming back to George Miller and the Magical Number Seven, Plus or Minus Two (1956), there should be between 5 and 9 core gameplay systems in a game. Tacking on additional features later on only ends up in a mess or having those features ignored (FTL: Faster than Light). Ultimately, the asynchronous social interaction system feels like in the context of Last Stand, and that's a problem.
+
+I don't believe I will continue to develop the idea in the context of BS:LS and I will pull out existing systems that have been implemented to focus on the core gameplay mechanics. Perhaps in the future I will revisit the idea, but it would need to be as a core gameplay system that is there from the start of development.
 
 ## <ins>Statement of Intellectual Property[Week 12]</ins>
 
