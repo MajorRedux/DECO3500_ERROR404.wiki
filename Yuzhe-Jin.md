@@ -56,6 +56,6 @@ __Reflection:__
 
 <figure class="third">
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true", width="270">
-    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true", width="270">
-    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true", width="270">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting2.png?raw=true", width="270">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting3.png?raw=true", width="270">
 </figure>
