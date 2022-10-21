@@ -52,5 +52,5 @@ __Reflection:__
 
 2. Give users a series of personal labels, which can be customized or can use the default labels of the system to enrich users' personal information. 
 
-3. The live streaming function is really irrelevant to the main design. Instead of the live streaming function, the design focuses on recommending friends.
+3. The live streaming function is really irrelevant to the main design. Instead of the live streaming function, the design focuses on recommending friends. So I decided to remove the live streaming feature.
 
