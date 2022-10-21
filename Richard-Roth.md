@@ -68,6 +68,16 @@ Business cards used to promote the project.
 
 # <ins>**Prototype**</ins>
 
+The asynchronous prosocial interaction system can be accessed from the BrightStar: Last Stand Itch.IO page under the title of BrightStar: Last Stand DECO. Download the file and unzip it, use the BrightStarLastStand.exe to play. Inside the game, go to Embark and use the key controls to select the first choice three times, which will allow you to enter the game.
+
+[BrightStar: Last Stand Itch.IO Page](https://ikaridojo.itch.io/brightstar-last-stand)
+
+![prototype](https://user-images.githubusercontent.com/28383340/197092477-164c744d-147f-4782-a8a2-45995b7e821a.PNG)
+<div align="center"><i>BrightStar Last Stand Prototype on the Itch.IO page</i></div><br>
+
+![startGame](https://user-images.githubusercontent.com/28383340/197095264-f6baf7b2-1593-4a51-8c53-b95416c12d0b.gif)
+<div align="center"><i>Starting a Game</i></div>
+
 # <ins>**Summary**</ins>
 
 
