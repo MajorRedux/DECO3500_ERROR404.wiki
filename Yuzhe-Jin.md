@@ -81,3 +81,15 @@ Group chat recommend pages.
 __update__   
 The live streaming function was removed, and group chats and personal recommendations were divided into two modules. 
 And completed in the personal recommendation interface according to the location of the recommendation system. You can find friends who are close to you and who like you, depending on where you are.
+
+I showed the prototype to tutor and 20 players. 
+__Feedback from my Tutor:__    
+1. Users still need to be attractive enough to communicate with others, and the problem of social fear and reluctance to communicate with others has not been solved. 
+
+__Player feedback:__    
+1. The recommendation system of group chat is not active enough. A pop-up window can be added to randomly recommend group chat to users according to their game Settings. Because many people don't actively search group chats to join them. 
+
+__Reflection:__ 
+1. Measures to increase attractiveness have been included in the design, namely the coin reward system. In the future, a series of tasks + rewards will be adopted to promote users to use the social and mobile functions designed by us.    
+2. Group chat recommendation is a good suggestion, which will be added to the system later.   
+
