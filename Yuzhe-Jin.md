@@ -105,3 +105,13 @@ Random group chat recommendation window & coins and reward system.
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/random%20recommend.png?raw=true", width="300">
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/Reward%20task.png?raw=true", width="300">
 </figure>
+
+## <ins>Conclusion</ins>
+The platform is divided into four main functions: 
+__1. Set user label:__ set up personal Tags, which includes some basic personal information, games being played, and personal preferences tags. Help other users and systems better understand you.
+
+__2. Friend recommendation system:__ The system customizes friend recommendation for users according to various labels set by users. It can recommend by distance first or game first. At the same time, the method of finding recommended friends in the map is provided. The recommended friends near the user are marked on the map, which provides users with alternative friend selection methods.
+
+__3. Group chat recommendation system:__ The system establishes group chats according to the game tags set by users, and invites players with corresponding tags to join. Players can also search for the appropriate group chat by searching for the tag combination they want. At the same time, for players who do not like to actively search for group chats, the system will occasionally push a random group chat invitation to the player, and the player can choose to join or not join.
+
+__4. Reward system:__ Users are rewarded with coins for completing tasks, and use the coins to exchange for in-game virtual items. The purpose of the rewards for completing quests is to motivate players to use the social and mobile features I designed. Encourage socializing for rewards. These include the task of meeting friends offline and receiving a large amount of coins when completed. Encourage people to engage in a moderate amount of real-world socializing under the influence of COVID-19.
