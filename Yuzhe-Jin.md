@@ -45,3 +45,12 @@ __Feedback from my Tutor:__
 __Player feedback:__   
 
 1. There is no need for live streaming function, which will make people spend a lot of time watching live streaming instead of chatting with friends. There are many livestreaming platforms, while the traditional ones are not attractive.  
+
+__Reflection:__
+ 
+1. The Mobile concept needs to be more location-related, and location-related systems should be added and really integrated into use. 
+
+2. Give users a series of personal labels, which can be customized or can use the default labels of the system to enrich users' personal information. 
+
+3. The live streaming function is really irrelevant to the main design. Instead of the live streaming function, the design focuses on recommending friends.
+
