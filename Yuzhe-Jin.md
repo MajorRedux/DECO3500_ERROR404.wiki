@@ -91,5 +91,5 @@ __Player feedback:__
 
 __Reflection:__ 
 1. Measures to increase attractiveness have been included in the design, namely the coin reward system. In the future, a series of tasks + rewards will be adopted to promote users to use the social and mobile functions designed by us.    
-2. Group chat recommendation is a good suggestion, which will be added to the system later.   
+2. Random group chat recommendation with pop-up window is a good suggestion, I will try to add into the system later.   
 
