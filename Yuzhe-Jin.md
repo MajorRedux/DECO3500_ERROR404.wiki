@@ -70,3 +70,10 @@ private friends recommend pages.
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/Map%20recommend.png?raw=true", width="270">
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/private%20chat.png?raw=true", width="270">
 </figure>
+
+Group chat recommend pages.
+<figure class="third">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/group%20chat%20recommend.png?raw=true", width="270">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/customize%20group%20tags.png?raw=true", width="270">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/group%20chat%20page.png?raw=true", width="270">
+</figure>
