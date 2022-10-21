@@ -98,5 +98,10 @@ __Reflection:__
 
 Through two rounds of user feedback, I designed and completed the final interactive prototype.
 
-__New functions:__  
+__New features:__  
 Random group chat recommendation window & coins and reward system.
+
+<figure class="half">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/random%20recommend.png?raw=true", width="300">
+    <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/Reward%20task.png?raw=true", width="300">
+</figure>
