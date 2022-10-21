@@ -27,3 +27,5 @@ Among them, the most important data are:
 I did a follow-up interview with the players who thought it was' not convenient enough 'to get more detailed feedback. 
 1. Game communities are often single game community, and people who talk about other games in one game community are often "attacked." 
 2. It's hard to find people who share the same interests in games with very different genres. Like people who play both League of Legends and Genshin impact.
+
+**This user data established the viability of my project, players were really inconvenienced in my problem space. The age information also tells me that my target audience is mainly adult gamers between the ages of 18 and 30.**
