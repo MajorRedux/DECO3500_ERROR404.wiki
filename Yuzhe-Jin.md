@@ -23,3 +23,7 @@ Among them, the most important data are:
   **Age:** There are 64 players between the ages of 18 and 30 (80%), 12 players between the ages of 12 and 18 (15%), and 4 players older than 30 (5%)  
  
   **Current friend-making experience for friends in the gaming community who are looking for more than two of the same games:** 74 players (92.5%) don't think it's convenient enough.
+
+I did a follow-up interview with the players who thought it was' not convenient enough 'to get more detailed feedback. 
+1. Game communities are often single game community, and people who talk about other games in one game community are often "attacked." 
+2. It's hard to find people who share the same interests in games with very different genres. Like people who play both League of Legends and Genshin impact.
