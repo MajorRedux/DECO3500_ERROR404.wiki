@@ -29,3 +29,6 @@ I did a follow-up interview with the players who thought it was' not convenient 
 2. It's hard to find people who share the same interests in games with very different genres. Like people who play both League of Legends and Genshin impact.
 
 **This user data established the viability of my project, players were really inconvenienced in my problem space. The age information also tells me that my target audience is mainly adult gamers between the ages of 18 and 30.**
+
+![low fidelity prototype](https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/low%20fidelity%20prototype%20.jpg?raw=true)
+<div align="center"><i>low fidelity prototype</i></div>
