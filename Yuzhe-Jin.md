@@ -78,6 +78,6 @@ Group chat recommend pages.
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/group%20chat%20page.png?raw=true", width="270">
 </figure>
 
-__update__
+__update__   
 The live streaming function was removed, and group chats and personal recommendations were divided into two modules. 
 And completed in the personal recommendation interface according to the location of the recommendation system. You can find friends who are close to you and who like you, depending on where you are.
