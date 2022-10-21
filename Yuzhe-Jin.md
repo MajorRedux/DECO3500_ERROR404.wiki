@@ -54,6 +54,9 @@ __Reflection:__
 
 3. The live streaming function is really irrelevant to the main design. Instead of the live streaming function, the design focuses on recommending friends. So I decided to remove the live streaming feature.
 
+__Stage3: Iterative design and interaction models.__ 
+Based on the feedback from tutor and users on the prototype, I modified the design and made an interactive prototype.
+
 <figure class="third">
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting1.png?raw=true", width="270">
     <img src="https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/setting2.png?raw=true", width="270">
