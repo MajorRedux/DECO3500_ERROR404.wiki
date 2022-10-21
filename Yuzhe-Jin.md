@@ -16,3 +16,8 @@ At present, there are many third-party game communities outside of games on the 
 
 ## <ins>Desgin Process</ins>
 ### <ins>Stage 1: Research</ins>
+Questionnaire: 
+At the beginning of the project, in order to confirm the needs of users, I sent an online questionnaire to 80 different types of game players to obtain some basic user information. 
+Among them, the most important data are: 
+**Age:** There are 64 players between the ages of 18 and 30 (80%), 12 players between the ages of 12 and 18 (15%), and 4 players older than 30 (5%) 
+**Current friend-making experience for friends in the gaming community who are looking for more than two of the same games:** 74 players (92.5%) don't think it's convenient enough.
