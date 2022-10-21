@@ -15,7 +15,7 @@ Improve the experience of making friends in the game community outside the game
 At present, there are many third-party game communities outside of games on the Internet. The purpose of the community is to improve the friendship experience of game players outside the game and facilitate players to find like-minded friends on a certain game they are interested in. However, most of the gaming community that exists today treats each game separately. A game community like this isn't much help when players are looking for friends with whom they have multiple games in common.
 
 ## <ins>Desgin Process</ins>
-### <ins>Stage 1: Research</ins>
+### <ins>Stage 1: Research (Week 7)</ins>
 **Questionnaire:** 
 At the beginning of the project, in order to confirm the needs of users, I sent an online questionnaire to 80 different types of game players to obtain some basic user information. 
 Among them, the most important data are:   
@@ -30,7 +30,7 @@ I did a follow-up interview with the players who thought it was' not convenient 
 
 **This user data established the viability of my project, players were really inconvenienced in my problem space. The age information also tells me that my target audience is mainly adult gamers between the ages of 18 and 30.**
 
-### <ins>Stage 2: Low fidelity prototype</ins>
+### <ins>Stage 2: Low fidelity prototype(Week 8)</ins>
 Following the planned design, I hand-drew a lo-fi prototype of the first edition and showed it to tutor and 20 players. 
 
 ![low fidelity prototype](https://github.com/MajorRedux/DECO3500_ERROR404/blob/main/Yuzhe%20Jin/images/low%20fidelity%20prototype%20.jpg?raw=true)
@@ -54,7 +54,7 @@ __Reflection:__
 
 3. The live streaming function is really irrelevant to the main design. Instead of the live streaming function, the design focuses on recommending friends. So I decided to remove the live streaming feature.
 
-### <ins>Stage3: Iterative design and interaction models</ins>
+### <ins>Stage3: Iterative design and interaction models(Week 10)</ins>
 Based on the feedback from tutor and users on the prototype, I modified the design and made an interactive prototype.
 
 Setting pages
@@ -94,7 +94,7 @@ __Reflection:__
 1. Measures to increase attractiveness have been included in the design, namely the coin reward system. In the future, a series of tasks + rewards will be adopted to promote users to use the social and mobile functions designed by us.    
 2. Random group chat recommendation with pop-up window is a good suggestion, I will try to add into the system later.   
 
-### <ins>Stage4: Iteration ver.2.0</ins>
+### <ins>Stage4: Iteration ver.2.0 (Week 11)</ins>
 
 Through two rounds of user feedback, I designed and completed the final interactive prototype.
 
