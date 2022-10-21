@@ -107,7 +107,7 @@ Random group chat recommendation window & coins and reward system.
 </figure>
 
 ## <ins>Conclusion</ins>
-The platform is divided into four main functions: 
+The platform is divided into four main functions:     
 __1. Set user label:__ set up personal Tags, which includes some basic personal information, games being played, and personal preferences tags. Help other users and systems better understand you.
 
 __2. Friend recommendation system:__ The system customizes friend recommendation for users according to various labels set by users. It can recommend by distance first or game first. At the same time, the method of finding recommended friends in the map is provided. The recommended friends near the user are marked on the map, which provides users with alternative friend selection methods.
